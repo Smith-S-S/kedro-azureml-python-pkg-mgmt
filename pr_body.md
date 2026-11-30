@@ -32,8 +32,9 @@ Packages that pip-compile resolved but that are not listed anywhere in `requirem
 <summary>Details</summary>
 
 ```
-1 package(s) resolved by pip-compile are not listed in requirements.in:
+2 package(s) resolved by pip-compile are not listed in requirements.in:
   - jupyter-builder
+  - pyarrow
 
 Add them to the appropriate 'Transitive Libraries' section of requirements.in to make the dependency explicit.
 ```
@@ -95,7 +96,6 @@ pyarrow/lib.pyx:42: ImportError
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 =========================== short test summary info ============================
 FAILED tests/smoke/test_kedro_pipeline.py::test_kedro_azureml_imports - ImportError: pyarrow requires NumPy 2.0 or newer, found 1.26.4
-==================== 1 failed, 2 passed, 1 warning in 0.45s ====================
 ```
 
 </details>
