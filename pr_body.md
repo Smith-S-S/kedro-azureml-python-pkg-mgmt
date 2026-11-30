@@ -1,4 +1,4 @@
-Automated update to requirements files following changes to `requirements.in` in commit 32c53ed332c9ea25f7b48c77fc2cdb9e61f534b4.
+Automated update to requirements files following changes to `requirements.in` in commit 4c40b0cea4a1499aff5cade3fb77eaa5203cf29c.
 
 **Files updated:**
 - `detailed_requirements.txt` — full pinned dependency graph (pip-compile output)
@@ -96,7 +96,6 @@ pyarrow/lib.pyx:42: ImportError
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 =========================== short test summary info ============================
 FAILED tests/smoke/test_kedro_pipeline.py::test_kedro_azureml_imports - ImportError: pyarrow requires NumPy 2.0 or newer, found 1.26.4
-==================== 1 failed, 2 passed, 1 warning in 0.39s ====================
 ```
 
 </details>
