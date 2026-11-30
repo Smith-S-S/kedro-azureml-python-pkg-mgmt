@@ -540,7 +540,8 @@ mypy-extensions==1.1.0
     # via
     #   typing-inspect
 narwhals==2.15.0
-    # via -r requirements.in
+    # via
+    #   plotly
 nbclient==0.10.2
     # via
     #   nbconvert
@@ -567,7 +568,7 @@ notebook-shim==0.2.4
     # via
     #   jupyterlab
     #   notebook
-numpy==2.2.3
+numpy==1.26.4
     # via
     #   blis
     #   contourpy
@@ -752,7 +753,7 @@ platformdirs==4.5.0
     # via
     #   jupyter-core
     #   pytoolconfig
-plotly==5.24.1
+plotly==6.3.0
     # via
     #   evidently
     #   kedro-viz
@@ -1022,8 +1023,7 @@ strictyaml==1.7.3
     # via
     #   azure-ai-ml
 tenacity==9.1.2
-    # via
-    #   plotly
+    # via -r requirements.in
 terminado==0.18.1
     # via
     #   jupyter-server
