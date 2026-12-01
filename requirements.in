@@ -35,7 +35,7 @@ kedro-viz==11.1.0
 
 ## Other MLOps Utilities
 omegaconf==2.3.0
-evidently==0.4.16
+evidently==0.4.40
 
 ## NLP tools
 spacy==3.8.2
@@ -185,7 +185,8 @@ plotly==6.3.0
     # Interactive graphing library for Python
 preshed==3.0.9
     # Cython hash table maps (used by spaCy)
-
+pyarrow==25.0.1
+    # Python library for Apache Arrow (high-performance data memory form
 pytz==2025.2
     # Brings the Olson tz database into Python
 scipy==1.16.1
