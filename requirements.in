@@ -31,7 +31,7 @@ kedro-datasets==10.0.0
 kedro-docker==0.6.0
 kedro-fast-api==0.6.1
 kedro-telemetry==0.7.0
-kedro-viz==11.1.0
+kedro-viz==12.6.0
 
 ## Other MLOps Utilities
 omegaconf==2.3.0
