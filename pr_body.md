@@ -1,4 +1,4 @@
-Automated update to requirements files following changes to `requirements.in` in commit 4c40b0cea4a1499aff5cade3fb77eaa5203cf29c.
+Automated update to requirements files following changes to `requirements.in` in commit 7e9de865fd4637a2704ce8a9babe6c06ecc97aa3.
 
 **Files updated:**
 - `detailed_requirements.txt` — full pinned dependency graph (pip-compile output)
@@ -32,9 +32,14 @@ Packages that pip-compile resolved but that are not listed anywhere in `requirem
 <summary>Details</summary>
 
 ```
-2 package(s) resolved by pip-compile are not listed in requirements.in:
+7 package(s) resolved by pip-compile are not listed in requirements.in:
+  - deprecation
   - jupyter-builder
-  - pyarrow
+  - opentelemetry-proto
+  - protobuf
+  - ujson
+  - uuid6
+  - werkzeug
 
 Add them to the appropriate 'Transitive Libraries' section of requirements.in to make the dependency explicit.
 ```
@@ -59,34 +64,9 @@ plugins: mock-2.0.0, Faker-37.8.0, anyio-4.15.1, cov-6.3.0
 collecting ... collected 3 items
 
 tests/smoke/test_kedro_pipeline.py::test_kedro_core_imports PASSED       [ 33%]
-tests/smoke/test_kedro_pipeline.py::test_kedro_azureml_imports FAILED    [ 66%]
+tests/smoke/test_kedro_pipeline.py::test_kedro_azureml_imports PASSED    [ 66%]
 tests/smoke/test_kedro_pipeline.py::test_pipeline_runs_locally PASSED    [100%]
 
-=================================== FAILURES ===================================
-__________________________ test_kedro_azureml_imports __________________________
-
-    def test_kedro_azureml_imports():
-        """kedro-azureml and its runtime dependencies must be importable.
-    
-        cachetools is a known runtime dependency of kedro-azureml that is not
-        always surfaced by pip-compile — if it goes missing, this test will catch it.
-        """
-        import kedro_azureml  # noqa: F401
-        import cachetools  # noqa: F401
-        import cloudpickle  # noqa: F401
->       import pyarrow  # noqa: F401
-        ^^^^^^^^^^^^^^
-
-tests/smoke/test_kedro_pipeline.py:26: 
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
-/usr/local/lib/python3.11/site-packages/pyarrow/__init__.py:59: in <module>
-    from pyarrow.lib import (BuildInfo, CppBuildInfo, RuntimeInfo, set_timezone_db_path,
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
-
->   raise ImportError(
-E   ImportError: pyarrow requires NumPy 2.0 or newer, found 1.26.4
-
-pyarrow/lib.pyx:42: ImportError
 =============================== warnings summary ===============================
 ../../../usr/local/lib/python3.11/site-packages/pytest_mock/plugin.py:200
   /usr/local/lib/python3.11/site-packages/pytest_mock/plugin.py:200: PytestRemovedIn10Warning: @pytest.yield_fixture is deprecated.
@@ -94,8 +74,7 @@ pyarrow/lib.pyx:42: ImportError
     @pytest.yield_fixture
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-=========================== short test summary info ============================
-FAILED tests/smoke/test_kedro_pipeline.py::test_kedro_azureml_imports - ImportError: pyarrow requires NumPy 2.0 or newer, found 1.26.4
+========================= 3 passed, 1 warning in 0.47s =========================
 ```
 
 </details>
