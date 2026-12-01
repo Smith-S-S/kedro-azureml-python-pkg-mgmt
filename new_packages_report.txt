@@ -1,5 +1,10 @@
-2 package(s) resolved by pip-compile are not listed in requirements.in:
+7 package(s) resolved by pip-compile are not listed in requirements.in:
+  - deprecation
   - jupyter-builder
-  - pyarrow
+  - opentelemetry-proto
+  - protobuf
+  - ujson
+  - uuid6
+  - werkzeug
 
 Add them to the appropriate 'Transitive Libraries' section of requirements.in to make the dependency explicit.
