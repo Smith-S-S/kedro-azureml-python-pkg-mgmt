@@ -28,7 +28,7 @@ kedro==1.3.0
 kedro-azureml==1.0.0
 kedro-boot==0.3.0
 kedro-datasets==10.0.0
-kedro-docker==0.6.0
+kedro-docker==0.7.0
 kedro-fast-api==0.6.1
 kedro-telemetry==0.7.0
 kedro-viz==12.6.0
