@@ -523,7 +523,7 @@ pyjwt==2.15.1
     # JSON Web Token implementation in Python
 requests-oauthlib==2.0.0
     # OAuthlib authentication support for Requests
-secure==0.3.0
+secure==2.0.2
     # Lightweight library to add security headers to HTTP responses
 
 ## Other General Utilities
