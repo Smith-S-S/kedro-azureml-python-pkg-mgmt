@@ -48,6 +48,8 @@ jobs:
       # ── 1. Compile ────────────────────────────────────────────────────────────
       - name: Run pip-compile
         id: pip_compile
+        # bash runs with -o pipefail, so a pip-compile failure isn't hidden by `| tee`
+        shell: bash
         run: |
           pip-compile --output-file=detailed_requirements.txt requirements.in \
             2>&1 | tee pip_compile_output.txt
@@ -122,10 +124,13 @@ jobs:
 
       - name: Run kedro smoke tests
         id: smoke_test
+        shell: bash
         run: |
+          set +e
           pytest tests/smoke/ -v 2>&1 | tee smoke_test_output.txt
-          exit_code=$?
+          exit_code=${PIPESTATUS[0]}   # pytest's code, not tee's
           echo "exit_code=${exit_code}" >> "$GITHUB_OUTPUT"
+          exit ${exit_code}
         continue-on-error: true
 
       # ── 5. Reverse dependency tree ────────────────────────────────────────────
