@@ -541,7 +541,7 @@ overrides==7.7.0
     # Decorator to verify that a method is overriding a parent method
 prometheus-client==0.23.1
     # Python client for Prometheus monitoring
-semver==2.13.0
+semver==3.2.0
     # Helper for Semantic Versioning
 wrapt==1.17.3
     # Module for decorators, wrappers, and monkey patching
