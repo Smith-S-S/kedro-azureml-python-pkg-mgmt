@@ -1,4 +1,4 @@
-Automated update to requirements files following changes to `requirements.in` in commit 7e9de865fd4637a2704ce8a9babe6c06ecc97aa3.
+Automated update to requirements files following changes to `requirements.in` in commit d2b8140b3d48302b2deed4dafeba671a9d24cf47.
 
 **Files updated:**
 - `detailed_requirements.txt` — full pinned dependency graph (pip-compile output)
@@ -48,7 +48,7 @@ Add them to the appropriate 'Transitive Libraries' section of requirements.in to
 
 ---
 
-## ✅ Kedro smoke tests passed
+## ❌ Kedro smoke tests FAILED — do not merge
 
 A minimal kedro pipeline and kedro-azureml import test ran against the compiled requirements to catch missing runtime dependencies.
 
@@ -64,9 +64,23 @@ plugins: mock-2.0.0, Faker-37.8.0, anyio-4.15.1, cov-6.3.0
 collecting ... collected 3 items
 
 tests/smoke/test_kedro_pipeline.py::test_kedro_core_imports PASSED       [ 33%]
-tests/smoke/test_kedro_pipeline.py::test_kedro_azureml_imports PASSED    [ 66%]
+tests/smoke/test_kedro_pipeline.py::test_kedro_azureml_imports FAILED    [ 66%]
 tests/smoke/test_kedro_pipeline.py::test_pipeline_runs_locally PASSED    [100%]
 
+=================================== FAILURES ===================================
+__________________________ test_kedro_azureml_imports __________________________
+
+    def test_kedro_azureml_imports():
+        """kedro-azureml and its runtime dependencies must be importable.
+    
+        cachetools is a known runtime dependency of kedro-azureml that is not
+        always surfaced by pip-compile — if it goes missing, this test will catch it.
+        """
+>       import kedro_azureml  # noqa: F401
+        ^^^^^^^^^^^^^^^^^^^^
+E       ModuleNotFoundError: No module named 'kedro_azureml'
+
+tests/smoke/test_kedro_pipeline.py:23: ModuleNotFoundError
 =============================== warnings summary ===============================
 ../../../usr/local/lib/python3.11/site-packages/pytest_mock/plugin.py:200
   /usr/local/lib/python3.11/site-packages/pytest_mock/plugin.py:200: PytestRemovedIn10Warning: @pytest.yield_fixture is deprecated.
@@ -74,7 +88,9 @@ tests/smoke/test_kedro_pipeline.py::test_pipeline_runs_locally PASSED    [100%]
     @pytest.yield_fixture
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-========================= 3 passed, 1 warning in 0.47s =========================
+=========================== short test summary info ============================
+FAILED tests/smoke/test_kedro_pipeline.py::test_kedro_azureml_imports - ModuleNotFoundError: No module named 'kedro_azureml'
+==================== 1 failed, 2 passed, 1 warning in 0.63s ====================
 ```
 
 </details>
