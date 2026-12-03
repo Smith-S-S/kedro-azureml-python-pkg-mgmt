@@ -1,6 +1,5 @@
 === adlfs ===
 adlfs==2023.10.0
-└── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 
 === aiofiles ===
 aiofiles==24.1.0
@@ -10,18 +9,15 @@ aiofiles==24.1.0
 aiohappyeyeballs==2.6.1
 └── aiohttp==3.14.5 [requires: aiohappyeyeballs>=2.5.0]
     └── adlfs==2023.10.0 [requires: aiohttp>=3.7.0]
-        └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 
 === aiohttp ===
 aiohttp==3.14.5
 └── adlfs==2023.10.0 [requires: aiohttp>=3.7.0]
-    └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 
 === aiosignal ===
 aiosignal==1.4.0
 └── aiohttp==3.14.5 [requires: aiosignal>=1.4.0]
     └── adlfs==2023.10.0 [requires: aiohttp>=3.7.0]
-        └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 
 === annotated-doc ===
 annotated-doc==0.0.4
@@ -31,7 +27,7 @@ annotated-doc==0.0.4
 
 === annotated-types ===
 annotated-types==0.7.0
-└── pydantic==2.10.6 [requires: annotated-types>=0.6.0]
+└── pydantic==2.14.2 [requires: annotated-types>=0.6.0]
     ├── confection==0.1.5 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0]
     │   ├── thinc==8.3.8 [requires: confection>=0.0.1,<1.0.0]
     │   │   └── spacy==3.8.2 [requires: thinc>=8.3.0,<8.4.0]
@@ -41,7 +37,6 @@ annotated-types==0.7.0
     ├── fastapi==0.136.3 [requires: pydantic>=2.9.0]
     │   ├── kedro_fast_api==0.6.1 [requires: fastapi]
     │   └── kedro-viz==12.6.0 [requires: fastapi>=0.100.0,<0.200.0]
-    ├── kedro-azureml==1.0.0 [requires: pydantic>=2.6.4,<2.11.0]
     ├── kedro-viz==12.6.0 [requires: pydantic>=2.0.0]
     ├── spacy==3.8.2 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0]
     ├── thinc==8.3.8 [requires: pydantic>=2.0.0,<3.0.0] (*)
@@ -51,10 +46,8 @@ annotated-types==0.7.0
 antlr4-python3-runtime==4.9.3
 └── omegaconf==2.3.0 [requires: antlr4-python3-runtime==4.9.*]
     └── kedro==1.3.0 [requires: omegaconf>=2.1.1]
-        ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
         ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
         ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-        │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
         ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
         ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
         ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -102,10 +95,8 @@ appdirs==1.4.4
 │   └── evidently==0.7.23 [requires: iterative-telemetry>=0.0.5]
 └── kedro-telemetry==0.7.0 [requires: appdirs>=1.4.4]
     ├── kedro==1.3.0 [requires: kedro-telemetry>=0.5.0]
-    │   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     │   ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │   │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     │   ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     │   ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     │   ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0] (*)
@@ -147,10 +138,8 @@ argon2-cffi-bindings==25.1.0
 arrow==1.3.0
 ├── cookiecutter==2.6.0 [requires: arrow]
 │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-│       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -179,7 +168,6 @@ asgiref==3.11.0
     └── opentelemetry-instrumentation-fastapi==0.66b2 [requires: opentelemetry-instrumentation-asgi==0.66b2]
         └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-fastapi>=0.66b1,<0.67b0]
             └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-                └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === asttokens ===
 asttokens==3.0.0
@@ -202,10 +190,8 @@ async-timeout==5.0.1
 attrs==25.4.0
 ├── aiohttp==3.14.5 [requires: attrs>=17.3.0]
 │   └── adlfs==2023.10.0 [requires: aiohttp>=3.7.0]
-│       └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 ├── jsonschema==4.25.1 [requires: attrs>=22.2.0]
 │   ├── azure-ai-ml==1.31.0 [requires: jsonschema>=4.0.0,<5.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 │   ├── azureml-dataprep==5.1.6 [requires: jsonschema]
 │   │   └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 │   ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
@@ -230,10 +216,8 @@ attrs==25.4.0
 │       │       └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
 │       └── nbconvert==7.17.2 [requires: nbformat>=5.7] (*)
 ├── kedro==1.3.0 [requires: attrs>=21.3]
-│   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -248,41 +232,37 @@ attrs==25.4.0
 
 === azure-ai-ml ===
 azure-ai-ml==1.31.0
-└── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === azure-common ===
 azure-common==1.1.28
 └── azure-ai-ml==1.31.0 [requires: azure-common>=1.1]
-    └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === azure-core ===
 azure-core==1.38.0
 ├── adlfs==2023.10.0 [requires: azure-core>=1.23.1,<2.0.0]
-│   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 ├── azure-ai-ml==1.31.0 [requires: azure-core>=1.23.0]
-│   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── azure-core-tracing-opentelemetry==1.0.0b13 [requires: azure-core>=1.24.0]
 │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-core-tracing-opentelemetry~=1.0.0b11]
-│       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry] (*)
+│       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
 ├── azure-identity==1.25.3 [requires: azure-core>=1.31.0]
-│   ├── adlfs==2023.10.0 [requires: azure-identity] (*)
+│   ├── adlfs==2023.10.0 [requires: azure-identity]
 │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
 │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59] (*)
 │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
 │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 ├── azure-mgmt-core==1.6.0 [requires: azure-core>=1.32.0]
-│   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0] (*)
+│   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0]
 │   └── mltable==1.6.3 [requires: azure-mgmt-core>=1.3.0,<2.0.0]
 ├── azure-monitor-opentelemetry==1.8.12 [requires: azure-core>=1.38.0,<2.0.0] (*)
 ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-core>=1.38.0,<2.0.0] (*)
 ├── azure-storage-blob==12.27.1 [requires: azure-core>=1.30.0]
-│   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0] (*)
-│   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0] (*)
+│   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
+│   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
 │   └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-│       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+│       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
 ├── azure-storage-file-datalake==12.17.0 [requires: azure-core>=1.30.0] (*)
 ├── azure-storage-file-share==12.26.0 [requires: azure-core>=1.37.0]
-│   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share] (*)
+│   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
 ├── mltable==1.6.3 [requires: azure-core>=1.8.0,!=1.22.0,<2.0.0]
 └── msrest==0.7.1 [requires: azure-core>=1.24.0]
     ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: msrest>=0.6.10] (*)
@@ -292,59 +272,48 @@ azure-core==1.38.0
 azure-core-tracing-opentelemetry==1.0.0b13
 └── azure-monitor-opentelemetry==1.8.12 [requires: azure-core-tracing-opentelemetry~=1.0.0b11]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === azure-datalake-store ===
 azure-datalake-store==0.0.53
 └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
-    └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 
 === azure-identity ===
 azure-identity==1.25.3
 ├── adlfs==2023.10.0 [requires: azure-identity]
-│   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
 │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
 │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
     └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 
 === azure-mgmt-core ===
 azure-mgmt-core==1.6.0
 ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0]
-│   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 └── mltable==1.6.3 [requires: azure-mgmt-core>=1.3.0,<2.0.0]
 
 === azure-monitor-opentelemetry ===
 azure-monitor-opentelemetry==1.8.12
 └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-    └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === azure-monitor-opentelemetry-exporter ===
 azure-monitor-opentelemetry-exporter==1.0.0b59
 └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === azure-storage-blob ===
 azure-storage-blob==12.27.1
 ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
-│   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
-│   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-    └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+    └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
 
 === azure-storage-file-datalake ===
 azure-storage-file-datalake==12.17.0
 └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
-    └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === azure-storage-file-share ===
 azure-storage-file-share==12.26.0
 └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
-    └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === azureml-dataprep ===
 azureml-dataprep==5.1.6
@@ -369,7 +338,6 @@ babel==2.17.0
 
 === backoff ===
 backoff==2.2.1
-└── kedro-azureml==1.0.0 [requires: backoff>=2.2.1,<3.0.0]
 
 === beautifulsoup4 ===
 beautifulsoup4==4.13.5
@@ -391,10 +359,8 @@ beautifulsoup4==4.13.5
 binaryornot==0.4.4
 └── cookiecutter==2.6.0 [requires: binaryornot>=0.4.4]
     └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-        ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
         ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
         ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-        │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
         ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
         ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
         ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -426,10 +392,8 @@ blis==1.3.3
 === build ===
 build==1.2.1
 ├── kedro==1.3.0 [requires: build>=0.7.0]
-│   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -438,8 +402,8 @@ build==1.2.1
 │   └── kedro-viz==12.6.0 [requires: kedro>=1.0.0]
 ├── nab-project==0.0.32 [requires: build>=1.2]
 │   ├── nab==0.0.32 [requires: nab-project==0.0.32]
-│   │   └── pipdeptree==4.2.16 [requires: nab>=0.0.19]
-│   └── pipdeptree==4.2.16 [requires: nab-project>=0.0.19]
+│   │   └── pipdeptree==4.2.18 [requires: nab>=0.0.19]
+│   └── pipdeptree==4.2.18 [requires: nab-project>=0.0.19]
 └── pip-tools==7.7.0 [requires: build>=1.0.0]
 
 === cachetools ===
@@ -473,43 +437,39 @@ certifi==2026.10.23
 │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: msrest>=0.6.10]
 │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
 │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│   │           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 │   └── mltable==1.6.3 [requires: msrest>=0.6.18]
 └── requests==2.33.0 [requires: certifi>=2023.5.7]
     ├── azure-core==1.38.0 [requires: requests>=2.21.0]
     │   ├── adlfs==2023.10.0 [requires: azure-core>=1.23.1,<2.0.0]
-    │   │   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
-    │   ├── azure-ai-ml==1.31.0 [requires: azure-core>=1.23.0] (*)
+    │   ├── azure-ai-ml==1.31.0 [requires: azure-core>=1.23.0]
     │   ├── azure-core-tracing-opentelemetry==1.0.0b13 [requires: azure-core>=1.24.0]
     │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-core-tracing-opentelemetry~=1.0.0b11] (*)
     │   ├── azure-identity==1.25.3 [requires: azure-core>=1.31.0]
-    │   │   ├── adlfs==2023.10.0 [requires: azure-identity] (*)
+    │   │   ├── adlfs==2023.10.0 [requires: azure-identity]
     │   │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17] (*)
     │   │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
     │   │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
     │   ├── azure-mgmt-core==1.6.0 [requires: azure-core>=1.32.0]
-    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0] (*)
+    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0]
     │   │   └── mltable==1.6.3 [requires: azure-mgmt-core>=1.3.0,<2.0.0]
     │   ├── azure-monitor-opentelemetry==1.8.12 [requires: azure-core>=1.38.0,<2.0.0] (*)
     │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-core>=1.38.0,<2.0.0] (*)
     │   ├── azure-storage-blob==12.27.1 [requires: azure-core>=1.30.0]
-    │   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0] (*)
-    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0] (*)
+    │   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
+    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
     │   │   └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-    │   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+    │   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
     │   ├── azure-storage-file-datalake==12.17.0 [requires: azure-core>=1.30.0] (*)
     │   ├── azure-storage-file-share==12.26.0 [requires: azure-core>=1.37.0]
-    │   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share] (*)
+    │   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
     │   ├── mltable==1.6.3 [requires: azure-core>=1.8.0,!=1.22.0,<2.0.0]
     │   └── msrest==0.7.1 [requires: azure-core>=1.24.0] (*)
     ├── azure-datalake-store==0.0.53 [requires: requests>=2.20.0]
-    │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1] (*)
+    │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
     ├── cookiecutter==2.6.0 [requires: requests>=2.23.0]
     │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-    │       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -553,23 +513,21 @@ cffi==2.0.0
 │               └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
 ├── azure-datalake-store==0.0.53 [requires: cffi]
 │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
-│       └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 └── cryptography==50.0.0 [requires: cffi>=2.0.0]
     ├── azure-identity==1.25.3 [requires: cryptography>=2.5]
-    │   ├── adlfs==2023.10.0 [requires: azure-identity] (*)
+    │   ├── adlfs==2023.10.0 [requires: azure-identity]
     │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
     │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
     │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-    │   │           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
     │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
     │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
     ├── azure-storage-blob==12.27.1 [requires: cryptography>=2.1.4]
-    │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0] (*)
-    │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0] (*)
+    │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
+    │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
     │   └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-    │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+    │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
     ├── azure-storage-file-share==12.26.0 [requires: cryptography>=2.1.4]
-    │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share] (*)
+    │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
     ├── evidently==0.7.23 [requires: cryptography>=43.0.1]
     ├── mltable==1.6.3 [requires: cryptography!=1.9,!=2.0.*,!=2.1.*,!=2.2.*]
     ├── msal==1.37.0 [requires: cryptography>=2.5,<51]
@@ -585,10 +543,8 @@ chardet==5.2.0
 └── binaryornot==0.4.4 [requires: chardet>=3.0.2]
     └── cookiecutter==2.6.0 [requires: binaryornot>=0.4.4]
         └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-            ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
             ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
             ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-            │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
             ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
             ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
             ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -601,43 +557,39 @@ charset-normalizer==3.4.4
 └── requests==2.33.0 [requires: charset-normalizer>=2,<4]
     ├── azure-core==1.38.0 [requires: requests>=2.21.0]
     │   ├── adlfs==2023.10.0 [requires: azure-core>=1.23.1,<2.0.0]
-    │   │   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
     │   ├── azure-ai-ml==1.31.0 [requires: azure-core>=1.23.0]
-    │   │   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
     │   ├── azure-core-tracing-opentelemetry==1.0.0b13 [requires: azure-core>=1.24.0]
     │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-core-tracing-opentelemetry~=1.0.0b11]
-    │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry] (*)
+    │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
     │   ├── azure-identity==1.25.3 [requires: azure-core>=1.31.0]
-    │   │   ├── adlfs==2023.10.0 [requires: azure-identity] (*)
+    │   │   ├── adlfs==2023.10.0 [requires: azure-identity]
     │   │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
     │   │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59] (*)
     │   │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
     │   │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
     │   ├── azure-mgmt-core==1.6.0 [requires: azure-core>=1.32.0]
-    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0] (*)
+    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0]
     │   │   └── mltable==1.6.3 [requires: azure-mgmt-core>=1.3.0,<2.0.0]
     │   ├── azure-monitor-opentelemetry==1.8.12 [requires: azure-core>=1.38.0,<2.0.0] (*)
     │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-core>=1.38.0,<2.0.0] (*)
     │   ├── azure-storage-blob==12.27.1 [requires: azure-core>=1.30.0]
-    │   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0] (*)
-    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0] (*)
+    │   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
+    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
     │   │   └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-    │   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+    │   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
     │   ├── azure-storage-file-datalake==12.17.0 [requires: azure-core>=1.30.0] (*)
     │   ├── azure-storage-file-share==12.26.0 [requires: azure-core>=1.37.0]
-    │   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share] (*)
+    │   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
     │   ├── mltable==1.6.3 [requires: azure-core>=1.8.0,!=1.22.0,<2.0.0]
     │   └── msrest==0.7.1 [requires: azure-core>=1.24.0]
     │       ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: msrest>=0.6.10] (*)
     │       └── mltable==1.6.3 [requires: msrest>=0.6.18]
     ├── azure-datalake-store==0.0.53 [requires: requests>=2.20.0]
-    │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1] (*)
+    │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
     ├── cookiecutter==2.6.0 [requires: requests>=2.23.0]
     │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-    │       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -670,10 +622,8 @@ click==8.3.3
 │   └── kedro-viz==12.6.0 [requires: click-default-group]
 ├── cookiecutter==2.6.0 [requires: click>=7.0,<9.0.0]
 │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-│       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -712,14 +662,12 @@ cloudpathlib==0.19.0
 
 === cloudpickle ===
 cloudpickle==2.2.1
-├── azureml-dataprep==5.1.6 [requires: cloudpickle>=1.1.0,<3.0.0]
-│   └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
-└── kedro-azureml==1.0.0 [requires: cloudpickle>=2.1.0,<3.0.0]
+└── azureml-dataprep==5.1.6 [requires: cloudpickle>=1.1.0,<3.0.0]
+    └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 
 === colorama ===
 colorama==0.4.6
 └── azure-ai-ml==1.31.0 [requires: colorama<1.0.0]
-    └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === comm ===
 comm==0.2.3
@@ -742,10 +690,8 @@ contourpy==1.3.0
 === cookiecutter ===
 cookiecutter==2.6.0
 └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-    ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -765,25 +711,23 @@ cross-web==0.7.0
 cryptography==50.0.0
 ├── azure-identity==1.25.3 [requires: cryptography>=2.5]
 │   ├── adlfs==2023.10.0 [requires: azure-identity]
-│   │   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
 │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
 │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│   │           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
 │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 ├── azure-storage-blob==12.27.1 [requires: cryptography>=2.1.4]
-│   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0] (*)
-│   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0] (*)
+│   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
+│   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
 │   └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-│       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+│       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
 ├── azure-storage-file-share==12.26.0 [requires: cryptography>=2.1.4]
-│   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share] (*)
+│   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
 ├── evidently==0.7.23 [requires: cryptography>=43.0.1]
 ├── mltable==1.6.3 [requires: cryptography!=1.9,!=2.0.*,!=2.1.*,!=2.2.*]
 ├── msal==1.37.0 [requires: cryptography>=2.5,<51]
 │   ├── azure-datalake-store==0.0.53 [requires: msal>=1.16.0,<2]
-│   │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1] (*)
+│   │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
 │   ├── azure-identity==1.25.3 [requires: msal>=1.35.1] (*)
 │   └── msal-extensions==1.3.1 [requires: msal>=1.29,<2]
 │       └── azure-identity==1.25.3 [requires: msal-extensions>=1.2.0] (*)
@@ -853,10 +797,8 @@ dnspython==2.9.2
 dynaconf==3.2.13
 ├── evidently==0.7.23 [requires: dynaconf>=3.2.4]
 └── kedro==1.3.0 [requires: dynaconf>=3.1.2,<4.0]
-    ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -947,20 +889,16 @@ fqdn==1.5.1
 frozenlist==1.8.0
 ├── aiohttp==3.14.5 [requires: frozenlist>=1.1.1]
 │   └── adlfs==2023.10.0 [requires: aiohttp>=3.7.0]
-│       └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 └── aiosignal==1.4.0 [requires: frozenlist>=1.1.0]
     └── aiohttp==3.14.5 [requires: aiosignal>=1.4.0] (*)
 
 === fsspec ===
 fsspec==2026.9.0
 ├── adlfs==2023.10.0 [requires: fsspec>=2023.9.0]
-│   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 ├── evidently==0.7.23 [requires: fsspec>=2024.9.0]
 ├── kedro==1.3.0 [requires: fsspec>=2021.4]
-│   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -973,10 +911,8 @@ fsspec==2026.9.0
 gitdb==4.0.12
 └── GitPython==3.2.1 [requires: gitdb>=4.0.1,<5]
     └── kedro==1.3.0 [requires: GitPython>=3.0]
-        ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
         ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
         ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-        │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
         ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
         ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
         ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -987,10 +923,8 @@ gitdb==4.0.12
 === gitpython ===
 GitPython==3.2.1
 └── kedro==1.3.0 [requires: GitPython>=3.0]
-    ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -1080,43 +1014,39 @@ idna==3.16
 ├── requests==2.33.0 [requires: idna>=2.5,<4]
 │   ├── azure-core==1.38.0 [requires: requests>=2.21.0]
 │   │   ├── adlfs==2023.10.0 [requires: azure-core>=1.23.1,<2.0.0]
-│   │   │   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 │   │   ├── azure-ai-ml==1.31.0 [requires: azure-core>=1.23.0]
-│   │   │   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 │   │   ├── azure-core-tracing-opentelemetry==1.0.0b13 [requires: azure-core>=1.24.0]
 │   │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-core-tracing-opentelemetry~=1.0.0b11]
-│   │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry] (*)
+│   │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
 │   │   ├── azure-identity==1.25.3 [requires: azure-core>=1.31.0]
-│   │   │   ├── adlfs==2023.10.0 [requires: azure-identity] (*)
+│   │   │   ├── adlfs==2023.10.0 [requires: azure-identity]
 │   │   │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
 │   │   │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59] (*)
 │   │   │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
 │   │   │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 │   │   ├── azure-mgmt-core==1.6.0 [requires: azure-core>=1.32.0]
-│   │   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0] (*)
+│   │   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0]
 │   │   │   └── mltable==1.6.3 [requires: azure-mgmt-core>=1.3.0,<2.0.0]
 │   │   ├── azure-monitor-opentelemetry==1.8.12 [requires: azure-core>=1.38.0,<2.0.0] (*)
 │   │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-core>=1.38.0,<2.0.0] (*)
 │   │   ├── azure-storage-blob==12.27.1 [requires: azure-core>=1.30.0]
-│   │   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0] (*)
-│   │   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0] (*)
+│   │   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
+│   │   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
 │   │   │   └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-│   │   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+│   │   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
 │   │   ├── azure-storage-file-datalake==12.17.0 [requires: azure-core>=1.30.0] (*)
 │   │   ├── azure-storage-file-share==12.26.0 [requires: azure-core>=1.37.0]
-│   │   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share] (*)
+│   │   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
 │   │   ├── mltable==1.6.3 [requires: azure-core>=1.8.0,!=1.22.0,<2.0.0]
 │   │   └── msrest==0.7.1 [requires: azure-core>=1.24.0]
 │   │       ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: msrest>=0.6.10] (*)
 │   │       └── mltable==1.6.3 [requires: msrest>=0.6.18]
 │   ├── azure-datalake-store==0.0.53 [requires: requests>=2.20.0]
-│   │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1] (*)
+│   │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
 │   ├── cookiecutter==2.6.0 [requires: requests>=2.23.0]
 │   │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-│   │       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -1141,7 +1071,7 @@ idna==3.16
 │       └── spacy==3.8.2 [requires: weasel>=0.1.0,<0.5.0]
 └── yarl==1.25.1 [requires: idna>=2.0]
     └── aiohttp==3.14.5 [requires: yarl>=1.25.1,<2.0]
-        └── adlfs==2023.10.0 [requires: aiohttp>=3.7.0] (*)
+        └── adlfs==2023.10.0 [requires: aiohttp>=3.7.0]
 
 === importlib-metadata ===
 importlib_metadata==8.7.0
@@ -1167,20 +1097,18 @@ ipython==8.37.0
 === isodate ===
 isodate==0.7.2
 ├── azure-ai-ml==1.31.0 [requires: isodate<1.0.0]
-│   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── azure-storage-blob==12.27.1 [requires: isodate>=0.6.1]
 │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
-│   │   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
-│   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0] (*)
+│   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
 │   └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-│       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+│       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
 ├── azure-storage-file-datalake==12.17.0 [requires: isodate>=0.6.1] (*)
 ├── azure-storage-file-share==12.26.0 [requires: isodate>=0.6.1]
-│   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share] (*)
+│   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
 └── msrest==0.7.1 [requires: isodate>=0.6.0]
     ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: msrest>=0.6.10]
     │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
-    │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry] (*)
+    │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
     └── mltable==1.6.3 [requires: msrest>=0.6.18]
 
 === isoduration ===
@@ -1216,10 +1144,8 @@ jedi==0.19.2
 Jinja2==3.1.6
 ├── cookiecutter==2.6.0 [requires: Jinja2>=2.7,<4.0.0]
 │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-│       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -1278,7 +1204,6 @@ jsonpointer==3.0.0
 === jsonschema ===
 jsonschema==4.25.1
 ├── azure-ai-ml==1.31.0 [requires: jsonschema>=4.0.0,<5.0.0]
-│   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── azureml-dataprep==5.1.6 [requires: jsonschema]
 │   └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
@@ -1307,7 +1232,6 @@ jsonschema==4.25.1
 jsonschema-specifications==2025.9.1
 └── jsonschema==4.25.1 [requires: jsonschema-specifications>=2023.3.6]
     ├── azure-ai-ml==1.31.0 [requires: jsonschema>=4.0.0,<5.0.0]
-    │   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
     ├── azureml-dataprep==5.1.6 [requires: jsonschema]
     │   └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
     ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
@@ -1468,10 +1392,8 @@ jupyterlab_server==2.28.0
 
 === kedro ===
 kedro==1.3.0
-├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -1480,25 +1402,19 @@ kedro==1.3.0
 └── kedro-viz==12.6.0 [requires: kedro>=1.0.0]
 kedro-telemetry==0.7.0
 ├── kedro==1.3.0 [requires: kedro-telemetry>=0.5.0]
-│   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0] (*)
 │   └── kedro-viz==12.6.0 [requires: kedro>=1.0.0]
 └── kedro-viz==12.6.0 [requires: kedro-telemetry>=0.6.0]
 
-=== kedro-azureml ===
-kedro-azureml==1.0.0
-
 === kedro-boot ===
 kedro-boot==0.3.0
 
 === kedro-datasets ===
 kedro-datasets==10.0.0
-└── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 
 === kedro-docker ===
 kedro-docker==0.7.0
@@ -1508,10 +1424,8 @@ kedro_fast_api==0.6.1
 
 === kedro-telemetry ===
 kedro==1.3.0
-├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -1520,10 +1434,8 @@ kedro==1.3.0
 └── kedro-viz==12.6.0 [requires: kedro>=1.0.0]
 kedro-telemetry==0.7.0
 ├── kedro==1.3.0 [requires: kedro-telemetry>=0.5.0]
-│   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0] (*)
@@ -1568,7 +1480,6 @@ lark==1.3.1
 === lazy-loader ===
 lazy_loader==0.4
 └── kedro-datasets==10.0.0 [requires: lazy_loader]
-    └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 
 === litestar ===
 litestar==2.24.0
@@ -1590,10 +1501,8 @@ markdown-it-py==4.0.0
 └── rich==14.1.0 [requires: markdown-it-py>=2.2.0]
     ├── cookiecutter==2.6.0 [requires: rich]
     │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-    │       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -1618,10 +1527,8 @@ MarkupSafe==3.0.3
 ├── Jinja2==3.1.6 [requires: MarkupSafe>=2.0]
 │   ├── cookiecutter==2.6.0 [requires: Jinja2>=2.7,<4.0.0]
 │   │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-│   │       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -1652,7 +1559,6 @@ MarkupSafe==3.0.3
 === marshmallow ===
 marshmallow==3.26.2
 └── azure-ai-ml==1.31.0 [requires: marshmallow>=3.5,<4.0.0]
-    └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === matplotlib ===
 matplotlib==3.9.4
@@ -1673,10 +1579,8 @@ mdurl==0.1.2
     └── rich==14.1.0 [requires: markdown-it-py>=2.2.0]
         ├── cookiecutter==2.6.0 [requires: rich]
         │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-        │       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
         │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
         │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-        │       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
         │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
         │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
         │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -1718,10 +1622,8 @@ mltable==1.6.3
 === more-itertools ===
 more-itertools==10.7.0
 └── kedro==1.3.0 [requires: more-itertools>=8.14.0]
-    ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -1733,13 +1635,11 @@ more-itertools==10.7.0
 msal==1.37.0
 ├── azure-datalake-store==0.0.53 [requires: msal>=1.16.0,<2]
 │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
-│       └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 ├── azure-identity==1.25.3 [requires: msal>=1.35.1]
-│   ├── adlfs==2023.10.0 [requires: azure-identity] (*)
+│   ├── adlfs==2023.10.0 [requires: azure-identity]
 │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
 │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
 │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│   │           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
 │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 └── msal-extensions==1.3.1 [requires: msal>=1.29,<2]
@@ -1749,11 +1649,9 @@ msal==1.37.0
 msal-extensions==1.3.1
 └── azure-identity==1.25.3 [requires: msal-extensions>=1.2.0]
     ├── adlfs==2023.10.0 [requires: azure-identity]
-    │   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
     ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
     │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
     │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-    │           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
     └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
         └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 
@@ -1767,14 +1665,12 @@ msrest==0.7.1
 ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: msrest>=0.6.10]
 │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
 │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 └── mltable==1.6.3 [requires: msrest>=0.6.18]
 
 === multidict ===
 multidict==6.9.1
 ├── aiohttp==3.14.5 [requires: multidict>=4.5,<8.0]
 │   └── adlfs==2023.10.0 [requires: aiohttp>=3.7.0]
-│       └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 ├── litestar==2.24.0 [requires: multidict>=6.0.2]
 │   └── evidently==0.7.23 [requires: litestar>=2.19.0]
 └── yarl==1.25.1 [requires: multidict>=4.0]
@@ -1911,16 +1807,13 @@ oauthlib==4.0.1
         ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: msrest>=0.6.10]
         │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
         │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        │           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
         └── mltable==1.6.3 [requires: msrest>=0.6.18]
 
 === omegaconf ===
 omegaconf==2.3.0
 └── kedro==1.3.0 [requires: omegaconf>=2.1.1]
-    ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -1933,7 +1826,6 @@ opentelemetry-api==1.45.2
 ├── azure-core-tracing-opentelemetry==1.0.0b13 [requires: opentelemetry-api>=1.12.0]
 │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-core-tracing-opentelemetry~=1.0.0b11]
 │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: opentelemetry-api~=1.45.1]
 │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59] (*)
 ├── opentelemetry-instrumentation==0.66b2 [requires: opentelemetry-api~=1.4]
@@ -2001,7 +1893,6 @@ opentelemetry-instrumentation==0.66b2
 │   └── opentelemetry-instrumentation-fastapi==0.66b2 [requires: opentelemetry-instrumentation-asgi==0.66b2]
 │       └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-fastapi>=0.66b1,<0.67b0]
 │           └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│               └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── opentelemetry-instrumentation-dbapi==0.66b2 [requires: opentelemetry-instrumentation==0.66b2]
 │   └── opentelemetry-instrumentation-psycopg2==0.66b2 [requires: opentelemetry-instrumentation-dbapi==0.66b2]
 │       └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-psycopg2>=0.66b1,<0.67b0] (*)
@@ -2032,75 +1923,63 @@ opentelemetry-instrumentation-asgi==0.66b2
 └── opentelemetry-instrumentation-fastapi==0.66b2 [requires: opentelemetry-instrumentation-asgi==0.66b2]
     └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-fastapi>=0.66b1,<0.67b0]
         └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-            └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-instrumentation-dbapi ===
 opentelemetry-instrumentation-dbapi==0.66b2
 └── opentelemetry-instrumentation-psycopg2==0.66b2 [requires: opentelemetry-instrumentation-dbapi==0.66b2]
     └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-psycopg2>=0.66b1,<0.67b0]
         └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-            └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-instrumentation-django ===
 opentelemetry-instrumentation-django==0.66b2
 └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-django>=0.66b1,<0.67b0]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-instrumentation-fastapi ===
 opentelemetry-instrumentation-fastapi==0.66b2
 └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-fastapi>=0.66b1,<0.67b0]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-instrumentation-flask ===
 opentelemetry-instrumentation-flask==0.66b2
 └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-flask>=0.66b1,<0.67b0]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-instrumentation-httpx ===
 opentelemetry-instrumentation-httpx==0.66b2
 └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-httpx>=0.66b1,<0.67b0]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-instrumentation-logging ===
 opentelemetry-instrumentation-logging==0.66b2
 └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-logging>=0.66b1,<0.67b0]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-instrumentation-psycopg2 ===
 opentelemetry-instrumentation-psycopg2==0.66b2
 └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-psycopg2>=0.66b1,<0.67b0]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-instrumentation-requests ===
 opentelemetry-instrumentation-requests==0.66b2
 └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-requests>=0.66b1,<0.67b0]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-instrumentation-urllib ===
 opentelemetry-instrumentation-urllib==0.66b2
 └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-urllib>=0.66b1,<0.67b0]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-instrumentation-urllib3 ===
 opentelemetry-instrumentation-urllib3==0.66b2
 └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-urllib3>=0.66b1,<0.67b0]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-instrumentation-wsgi ===
 opentelemetry-instrumentation-wsgi==0.66b2
 ├── opentelemetry-instrumentation-django==0.66b2 [requires: opentelemetry-instrumentation-wsgi==0.66b2]
 │   └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-django>=0.66b1,<0.67b0]
 │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 └── opentelemetry-instrumentation-flask==0.66b2 [requires: opentelemetry-instrumentation-wsgi==0.66b2]
     └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-flask>=0.66b1,<0.67b0] (*)
 
@@ -2112,13 +1991,11 @@ opentelemetry-proto==1.45.2
 opentelemetry-resource-detector-azure==0.3.0
 └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-resource-detector-azure>=0.3.0,<1.0.0]
     └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === opentelemetry-sdk ===
 opentelemetry-sdk==1.45.2
 ├── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-sdk~=1.45.1]
 │   └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│       └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: opentelemetry-sdk~=1.45.1]
 │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59] (*)
 └── opentelemetry-resource-detector-azure==0.3.0 [requires: opentelemetry-sdk~=1.21]
@@ -2131,7 +2008,6 @@ opentelemetry-semantic-conventions==0.66b2
 │   │   └── opentelemetry-instrumentation-fastapi==0.66b2 [requires: opentelemetry-instrumentation-asgi==0.66b2]
 │   │       └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-fastapi>=0.66b1,<0.67b0]
 │   │           └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│   │               └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 │   ├── opentelemetry-instrumentation-dbapi==0.66b2 [requires: opentelemetry-instrumentation==0.66b2]
 │   │   └── opentelemetry-instrumentation-psycopg2==0.66b2 [requires: opentelemetry-instrumentation-dbapi==0.66b2]
 │   │       └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-psycopg2>=0.66b1,<0.67b0] (*)
@@ -2179,7 +2055,6 @@ opentelemetry-util-http==0.66b2
 │   └── opentelemetry-instrumentation-fastapi==0.66b2 [requires: opentelemetry-instrumentation-asgi==0.66b2]
 │       └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-fastapi>=0.66b1,<0.67b0]
 │           └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│               └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── opentelemetry-instrumentation-django==0.66b2 [requires: opentelemetry-util-http==0.66b2]
 │   └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-django>=0.66b1,<0.67b0] (*)
 ├── opentelemetry-instrumentation-fastapi==0.66b2 [requires: opentelemetry-util-http==0.66b2] (*)
@@ -2220,10 +2095,8 @@ overrides==7.7.0
 packaging==25.0
 ├── build==1.2.1 [requires: packaging>=19.1]
 │   ├── kedro==1.3.0 [requires: build>=0.7.0]
-│   │   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   │   ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │   │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   │   ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   │   ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   │   ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -2232,8 +2105,8 @@ packaging==25.0
 │   │   └── kedro-viz==12.6.0 [requires: kedro>=1.0.0]
 │   ├── nab-project==0.0.32 [requires: build>=1.2]
 │   │   ├── nab==0.0.32 [requires: nab-project==0.0.32]
-│   │   │   └── pipdeptree==4.2.16 [requires: nab>=0.0.19]
-│   │   └── pipdeptree==4.2.16 [requires: nab-project>=0.0.19]
+│   │   │   └── pipdeptree==4.2.18 [requires: nab>=0.0.19]
+│   │   └── pipdeptree==4.2.18 [requires: nab-project>=0.0.19]
 │   └── pip-tools==7.7.0 [requires: build>=1.0.0]
 ├── deprecation==2.1.0 [requires: packaging]
 │   └── evidently==0.7.23 [requires: deprecation>=2.1.0]
@@ -2257,17 +2130,16 @@ packaging==25.0
 ├── jupyterlab_server==2.28.0 [requires: packaging>=21.3] (*)
 ├── kedro-viz==12.6.0 [requires: packaging>=23.0]
 ├── lazy_loader==0.4 [requires: packaging]
-│   └── kedro-datasets==10.0.0 [requires: lazy_loader] (*)
+│   └── kedro-datasets==10.0.0 [requires: lazy_loader]
 ├── marshmallow==3.26.2 [requires: packaging>=17.0]
 │   └── azure-ai-ml==1.31.0 [requires: marshmallow>=3.5,<4.0.0]
-│       └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── matplotlib==3.9.4 [requires: packaging>=20.0]
 │   └── seaborn==0.13.2 [requires: matplotlib>=3.4,!=3.6.1]
 ├── nab==0.0.32 [requires: packaging>=26.4] (*)
 ├── nab-index==0.0.32 [requires: packaging>=26.4]
 │   ├── nab==0.0.32 [requires: nab-index==0.0.32] (*)
 │   ├── nab-project==0.0.32 [requires: nab-index==0.0.32] (*)
-│   └── pipdeptree==4.2.16 [requires: nab-index>=0.0.19]
+│   └── pipdeptree==4.2.18 [requires: nab-index>=0.0.19]
 ├── nab-markersets==0.0.32 [requires: packaging>=26.4]
 │   ├── nab==0.0.32 [requires: nab-markersets==0.0.32] (*)
 │   ├── nab-project==0.0.32 [requires: nab-markersets==0.0.32] (*)
@@ -2283,7 +2155,7 @@ packaging==25.0
 │   ├── opentelemetry-instrumentation-asgi==0.66b2 [requires: opentelemetry-instrumentation==0.66b2]
 │   │   └── opentelemetry-instrumentation-fastapi==0.66b2 [requires: opentelemetry-instrumentation-asgi==0.66b2]
 │   │       └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-fastapi>=0.66b1,<0.67b0]
-│   │           └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry] (*)
+│   │           └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
 │   ├── opentelemetry-instrumentation-dbapi==0.66b2 [requires: opentelemetry-instrumentation==0.66b2]
 │   │   └── opentelemetry-instrumentation-psycopg2==0.66b2 [requires: opentelemetry-instrumentation-dbapi==0.66b2]
 │   │       └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-psycopg2>=0.66b1,<0.67b0] (*)
@@ -2355,10 +2227,8 @@ pandocfilters==1.5.1
 === parse ===
 parse==1.20.2
 └── kedro==1.3.0 [requires: parse>=1.19.0]
-    ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -2441,10 +2311,8 @@ plotly==5.24.1
 === pluggy ===
 pluggy==1.6.0
 ├── kedro==1.3.0 [requires: pluggy>=1.0]
-│   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -2500,7 +2368,6 @@ prompt_toolkit==3.0.52
 propcache==0.4.1
 ├── aiohttp==3.14.5 [requires: propcache>=0.2.0]
 │   └── adlfs==2023.10.0 [requires: aiohttp>=3.7.0]
-│       └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 └── yarl==1.25.1 [requires: propcache>=0.2.1]
     └── aiohttp==3.14.5 [requires: yarl>=1.25.1,<2.0] (*)
 
@@ -2514,7 +2381,6 @@ psutil==7.1.0
 ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: psutil>=5.9,<8]
 │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
 │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 └── ipykernel==6.30.1 [requires: psutil>=5.7]
     └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
         └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
@@ -2555,7 +2421,6 @@ pure_eval==0.2.3
 pyarrow==26.0.0
 ├── azureml-dataprep==5.1.6 [requires: pyarrow>=0.17.0, extra: parquet]
 │   └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
-├── kedro-azureml==1.0.0 [requires: pyarrow>=11.0.0]
 └── pandas==2.3.2 [requires: pyarrow>=10.0.1, extra: parquet]
     └── evidently==0.7.23 [requires: pandas>=1.3.5]
 
@@ -2578,23 +2443,21 @@ pycparser==2.23
     │               └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
     ├── azure-datalake-store==0.0.53 [requires: cffi]
     │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
-    │       └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
     └── cryptography==50.0.0 [requires: cffi>=2.0.0]
         ├── azure-identity==1.25.3 [requires: cryptography>=2.5]
-        │   ├── adlfs==2023.10.0 [requires: azure-identity] (*)
+        │   ├── adlfs==2023.10.0 [requires: azure-identity]
         │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
         │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
         │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-        │   │           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
         │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
         │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
         ├── azure-storage-blob==12.27.1 [requires: cryptography>=2.1.4]
-        │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0] (*)
-        │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0] (*)
+        │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
+        │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
         │   └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-        │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+        │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
         ├── azure-storage-file-share==12.26.0 [requires: cryptography>=2.1.4]
-        │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share] (*)
+        │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
         ├── evidently==0.7.23 [requires: cryptography>=43.0.1]
         ├── mltable==1.6.3 [requires: cryptography!=1.9,!=2.0.*,!=2.1.*,!=2.2.*]
         ├── msal==1.37.0 [requires: cryptography>=2.5,<51]
@@ -2606,7 +2469,7 @@ pycparser==2.23
             └── msal==1.37.0 [requires: PyJWT>=1.0.0,<3] (*)
 
 === pydantic ===
-pydantic==2.10.6
+pydantic==2.14.2
 ├── confection==0.1.5 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0]
 │   ├── thinc==8.3.8 [requires: confection>=0.0.1,<1.0.0]
 │   │   └── spacy==3.8.2 [requires: thinc>=8.3.0,<8.4.0]
@@ -2616,15 +2479,14 @@ pydantic==2.10.6
 ├── fastapi==0.136.3 [requires: pydantic>=2.9.0]
 │   ├── kedro_fast_api==0.6.1 [requires: fastapi]
 │   └── kedro-viz==12.6.0 [requires: fastapi>=0.100.0,<0.200.0]
-├── kedro-azureml==1.0.0 [requires: pydantic>=2.6.4,<2.11.0]
 ├── kedro-viz==12.6.0 [requires: pydantic>=2.0.0]
 ├── spacy==3.8.2 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0]
 ├── thinc==8.3.8 [requires: pydantic>=2.0.0,<3.0.0] (*)
 └── weasel==0.4.1 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0] (*)
 
 === pydantic-core ===
-pydantic_core==2.27.2
-└── pydantic==2.10.6 [requires: pydantic_core==2.27.2]
+pydantic_core==2.50.2
+└── pydantic==2.14.2 [requires: pydantic_core==2.50.2]
     ├── confection==0.1.5 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0]
     │   ├── thinc==8.3.8 [requires: confection>=0.0.1,<1.0.0]
     │   │   └── spacy==3.8.2 [requires: thinc>=8.3.0,<8.4.0]
@@ -2634,7 +2496,6 @@ pydantic_core==2.27.2
     ├── fastapi==0.136.3 [requires: pydantic>=2.9.0]
     │   ├── kedro_fast_api==0.6.1 [requires: fastapi]
     │   └── kedro-viz==12.6.0 [requires: fastapi>=0.100.0,<0.200.0]
-    ├── kedro-azureml==1.0.0 [requires: pydantic>=2.6.4,<2.11.0]
     ├── kedro-viz==12.6.0 [requires: pydantic>=2.0.0]
     ├── spacy==3.8.2 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0]
     ├── thinc==8.3.8 [requires: pydantic>=2.0.0,<3.0.0] (*)
@@ -2643,7 +2504,6 @@ pydantic_core==2.27.2
 === pydash ===
 pydash==8.0.5
 └── azure-ai-ml==1.31.0 [requires: pydash>=6.0.0,<9.0.0]
-    └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === pygments ===
 Pygments==2.20.0
@@ -2670,10 +2530,8 @@ Pygments==2.20.0
 └── rich==14.1.0 [requires: Pygments>=2.13.0,<3.0.0]
     ├── cookiecutter==2.6.0 [requires: rich]
     │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-    │       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -2696,17 +2554,15 @@ Pygments==2.20.0
 === pyjwt ===
 PyJWT==2.15.1
 ├── azure-ai-ml==1.31.0 [requires: PyJWT<3.0.0]
-│   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── mltable==1.6.3 [requires: PyJWT<3.0.0]
 └── msal==1.37.0 [requires: PyJWT>=1.0.0,<3]
     ├── azure-datalake-store==0.0.53 [requires: msal>=1.16.0,<2]
     │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
-    │       └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
     ├── azure-identity==1.25.3 [requires: msal>=1.35.1]
-    │   ├── adlfs==2023.10.0 [requires: azure-identity] (*)
+    │   ├── adlfs==2023.10.0 [requires: azure-identity]
     │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
     │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
-    │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry] (*)
+    │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
     │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
     │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
     └── msal-extensions==1.3.1 [requires: msal>=1.29,<2]
@@ -2721,10 +2577,8 @@ pyparsing==3.2.0
 pyproject_hooks==1.2.0
 ├── build==1.2.1 [requires: pyproject_hooks]
 │   ├── kedro==1.3.0 [requires: build>=0.7.0]
-│   │   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   │   ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │   │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   │   ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   │   ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   │   ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -2733,8 +2587,8 @@ pyproject_hooks==1.2.0
 │   │   └── kedro-viz==12.6.0 [requires: kedro>=1.0.0]
 │   ├── nab-project==0.0.32 [requires: build>=1.2]
 │   │   ├── nab==0.0.32 [requires: nab-project==0.0.32]
-│   │   │   └── pipdeptree==4.2.16 [requires: nab>=0.0.19]
-│   │   └── pipdeptree==4.2.16 [requires: nab-project>=0.0.19]
+│   │   │   └── pipdeptree==4.2.18 [requires: nab>=0.0.19]
+│   │   └── pipdeptree==4.2.18 [requires: nab-project>=0.0.19]
 │   └── pip-tools==7.7.0 [requires: build>=1.0.0]
 ├── nab-project==0.0.32 [requires: pyproject_hooks>=1.2] (*)
 └── pip-tools==7.7.0 [requires: pyproject_hooks]
@@ -2758,10 +2612,8 @@ python-dateutil==2.9.0.post0
 ├── arrow==1.3.0 [requires: python-dateutil>=2.7.0]
 │   ├── cookiecutter==2.6.0 [requires: arrow]
 │   │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-│   │       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -2802,7 +2654,6 @@ python-dateutil==2.9.0.post0
 ├── strawberry-graphql==0.334.1 [requires: python-dateutil>=2.7]
 └── strictyaml==1.7.3 [requires: python-dateutil>=2.6.0]
     └── azure-ai-ml==1.31.0 [requires: strictyaml<2.0.0]
-        └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === python-dotenv ===
 python-dotenv==1.2.2
@@ -2834,10 +2685,8 @@ python-multipart==0.0.32
 python-slugify==8.0.4
 └── cookiecutter==2.6.0 [requires: python-slugify>=4.0.0]
     └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-        ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
         ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
         ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-        │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
         ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
         ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
         ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -2862,15 +2711,12 @@ pytz==2025.2
 === pyyaml ===
 PyYAML==6.0.3
 ├── azure-ai-ml==1.31.0 [requires: PyYAML>=5.1.0,<7.0.0]
-│   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── azureml-dataprep==5.1.6 [requires: PyYAML>=5.1.0,<7.0.0]
 │   └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 ├── cookiecutter==2.6.0 [requires: PyYAML>=5.3.1]
 │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-│       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -2930,7 +2776,6 @@ pyzmq==27.1.0
 referencing==0.36.2
 ├── jsonschema==4.25.1 [requires: referencing>=0.28.4]
 │   ├── azure-ai-ml==1.31.0 [requires: jsonschema>=4.0.0,<5.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 │   ├── azureml-dataprep==5.1.6 [requires: jsonschema]
 │   │   └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 │   ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
@@ -2967,43 +2812,39 @@ regex==2025.9.18
 requests==2.33.0
 ├── azure-core==1.38.0 [requires: requests>=2.21.0]
 │   ├── adlfs==2023.10.0 [requires: azure-core>=1.23.1,<2.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 │   ├── azure-ai-ml==1.31.0 [requires: azure-core>=1.23.0]
-│   │   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 │   ├── azure-core-tracing-opentelemetry==1.0.0b13 [requires: azure-core>=1.24.0]
 │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-core-tracing-opentelemetry~=1.0.0b11]
-│   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry] (*)
+│   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
 │   ├── azure-identity==1.25.3 [requires: azure-core>=1.31.0]
-│   │   ├── adlfs==2023.10.0 [requires: azure-identity] (*)
+│   │   ├── adlfs==2023.10.0 [requires: azure-identity]
 │   │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
 │   │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59] (*)
 │   │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
 │   │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 │   ├── azure-mgmt-core==1.6.0 [requires: azure-core>=1.32.0]
-│   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0] (*)
+│   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0]
 │   │   └── mltable==1.6.3 [requires: azure-mgmt-core>=1.3.0,<2.0.0]
 │   ├── azure-monitor-opentelemetry==1.8.12 [requires: azure-core>=1.38.0,<2.0.0] (*)
 │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-core>=1.38.0,<2.0.0] (*)
 │   ├── azure-storage-blob==12.27.1 [requires: azure-core>=1.30.0]
-│   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0] (*)
-│   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0] (*)
+│   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
+│   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
 │   │   └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-│   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+│   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
 │   ├── azure-storage-file-datalake==12.17.0 [requires: azure-core>=1.30.0] (*)
 │   ├── azure-storage-file-share==12.26.0 [requires: azure-core>=1.37.0]
-│   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share] (*)
+│   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
 │   ├── mltable==1.6.3 [requires: azure-core>=1.8.0,!=1.22.0,<2.0.0]
 │   └── msrest==0.7.1 [requires: azure-core>=1.24.0]
 │       ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: msrest>=0.6.10] (*)
 │       └── mltable==1.6.3 [requires: msrest>=0.6.18]
 ├── azure-datalake-store==0.0.53 [requires: requests>=2.20.0]
-│   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1] (*)
+│   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
 ├── cookiecutter==2.6.0 [requires: requests>=2.23.0]
 │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-│       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -3036,7 +2877,6 @@ requests-oauthlib==2.0.0
     ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: msrest>=0.6.10]
     │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59]
     │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-    │           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
     └── mltable==1.6.3 [requires: msrest>=0.6.18]
 
 === rfc3339-validator ===
@@ -3096,10 +2936,8 @@ rfc3987-syntax==1.1.0
 rich==14.1.0
 ├── cookiecutter==2.6.0 [requires: rich]
 │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-│       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -3131,7 +2969,6 @@ rope==1.13.0
 rpds-py==0.27.1
 ├── jsonschema==4.25.1 [requires: rpds-py>=0.7.1]
 │   ├── azure-ai-ml==1.31.0 [requires: jsonschema>=4.0.0,<5.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 │   ├── azureml-dataprep==5.1.6 [requires: jsonschema]
 │   │   └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 │   ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
@@ -3228,10 +3065,8 @@ six==1.17.0
 │   ├── arrow==1.3.0 [requires: python-dateutil>=2.7.0]
 │   │   ├── cookiecutter==2.6.0 [requires: arrow]
 │   │   │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-│   │   │       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   │   │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   │   │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │   │       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   │   │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   │   │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   │   │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -3271,7 +3106,6 @@ six==1.17.0
 │   ├── strawberry-graphql==0.334.1 [requires: python-dateutil>=2.7]
 │   └── strictyaml==1.7.3 [requires: python-dateutil>=2.6.0]
 │       └── azure-ai-ml==1.31.0 [requires: strictyaml<2.0.0]
-│           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 └── rfc3339-validator==0.1.4 [requires: six]
     ├── jsonschema==4.25.1 [requires: rfc3339-validator, extra: format-nongpl] (*)
     └── jupyter-events==0.12.0 [requires: rfc3339-validator] (*)
@@ -3286,10 +3120,8 @@ smmap==5.0.2
 └── gitdb==4.0.12 [requires: smmap>=3.0.1,<6]
     └── GitPython==3.2.1 [requires: gitdb>=4.0.1,<5]
         └── kedro==1.3.0 [requires: GitPython>=3.0]
-            ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
             ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
             ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-            │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
             ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
             ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
             ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -3368,7 +3200,6 @@ strawberry-graphql==0.334.1
 === strictyaml ===
 strictyaml==1.7.3
 └── azure-ai-ml==1.31.0 [requires: strictyaml<2.0.0]
-    └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 
 === tenacity ===
 tenacity==9.1.2
@@ -3398,10 +3229,8 @@ text-unidecode==1.3
 └── python-slugify==8.0.4 [requires: text-unidecode>=1.3]
     └── cookiecutter==2.6.0 [requires: python-slugify>=4.0.0]
         └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-            ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
             ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
             ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-            │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
             ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
             ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
             ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -3438,18 +3267,16 @@ tinycss2==1.4.0
 === tomli ===
 tomli==2.2.1
 ├── nab==0.0.32 [requires: tomli>=2.2]
-│   └── pipdeptree==4.2.16 [requires: nab>=0.0.19]
+│   └── pipdeptree==4.2.18 [requires: nab>=0.0.19]
 └── nab-project==0.0.32 [requires: tomli>=2.2]
     ├── nab==0.0.32 [requires: nab-project==0.0.32] (*)
-    └── pipdeptree==4.2.16 [requires: nab-project>=0.0.19]
+    └── pipdeptree==4.2.18 [requires: nab-project>=0.0.19]
 
 === tomli-w ===
 tomli_w==1.2.0
 ├── kedro==1.3.0 [requires: tomli_w]
-│   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -3490,7 +3317,6 @@ tornado==6.6.1
 === tqdm ===
 tqdm==4.67.1
 ├── azure-ai-ml==1.31.0 [requires: tqdm<5.0.0]
-│   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── nltk==3.10.4 [requires: tqdm]
 │   └── evidently==0.7.23 [requires: nltk>=3.6.7]
 └── spacy==3.8.2 [requires: tqdm>=4.38.0,<5.0.0]
@@ -3558,10 +3384,8 @@ types-python-dateutil==2.9.0.20250822
 └── arrow==1.3.0 [requires: types-python-dateutil>=2.8.10]
     ├── cookiecutter==2.6.0 [requires: arrow]
     │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-    │       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -3588,7 +3412,6 @@ types-python-dateutil==2.9.0.20250822
 typing_extensions==4.16.0
 ├── aiohttp==3.14.5 [requires: typing_extensions>=4.4]
 │   └── adlfs==2023.10.0 [requires: aiohttp>=3.7.0]
-│       └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 ├── aiosignal==1.4.0 [requires: typing_extensions>=4.2]
 │   └── aiohttp==3.14.5 [requires: aiosignal>=1.4.0] (*)
 ├── anyio==4.15.1 [requires: typing_extensions>=4.16.0]
@@ -3620,32 +3443,31 @@ typing_extensions==4.16.0
 │           ├── fastapi-cli==0.0.5 [requires: uvicorn>=0.15.0]
 │           └── kedro-viz==12.6.0 [requires: uvicorn>=0.30.0,<1.0]
 ├── azure-ai-ml==1.31.0 [requires: typing_extensions<5.0.0]
-│   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── azure-core==1.38.0 [requires: typing_extensions>=4.6.0]
-│   ├── adlfs==2023.10.0 [requires: azure-core>=1.23.1,<2.0.0] (*)
-│   ├── azure-ai-ml==1.31.0 [requires: azure-core>=1.23.0] (*)
+│   ├── adlfs==2023.10.0 [requires: azure-core>=1.23.1,<2.0.0]
+│   ├── azure-ai-ml==1.31.0 [requires: azure-core>=1.23.0]
 │   ├── azure-core-tracing-opentelemetry==1.0.0b13 [requires: azure-core>=1.24.0]
 │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-core-tracing-opentelemetry~=1.0.0b11]
-│   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry] (*)
+│   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
 │   ├── azure-identity==1.25.3 [requires: azure-core>=1.31.0]
-│   │   ├── adlfs==2023.10.0 [requires: azure-identity] (*)
+│   │   ├── adlfs==2023.10.0 [requires: azure-identity]
 │   │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
 │   │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59] (*)
 │   │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
 │   │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
 │   ├── azure-mgmt-core==1.6.0 [requires: azure-core>=1.32.0]
-│   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0] (*)
+│   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0]
 │   │   └── mltable==1.6.3 [requires: azure-mgmt-core>=1.3.0,<2.0.0]
 │   ├── azure-monitor-opentelemetry==1.8.12 [requires: azure-core>=1.38.0,<2.0.0] (*)
 │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-core>=1.38.0,<2.0.0] (*)
 │   ├── azure-storage-blob==12.27.1 [requires: azure-core>=1.30.0]
-│   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0] (*)
-│   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0] (*)
+│   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
+│   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
 │   │   └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-│   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+│   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
 │   ├── azure-storage-file-datalake==12.17.0 [requires: azure-core>=1.30.0] (*)
 │   ├── azure-storage-file-share==12.26.0 [requires: azure-core>=1.37.0]
-│   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share] (*)
+│   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
 │   ├── mltable==1.6.3 [requires: azure-core>=1.8.0,!=1.22.0,<2.0.0]
 │   └── msrest==0.7.1 [requires: azure-core>=1.24.0]
 │       ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: msrest>=0.6.10] (*)
@@ -3667,10 +3489,8 @@ typing_extensions==4.16.0
 │   └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 ├── jupyterlab==4.6.4 [requires: typing_extensions>=4.4.0] (*)
 ├── kedro==1.3.0 [requires: typing_extensions>=4.0]
-│   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
 │   ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-│   │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
 │   ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
 │   ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
 │   ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -3679,13 +3499,13 @@ typing_extensions==4.16.0
 │   └── kedro-viz==12.6.0 [requires: kedro>=1.0.0]
 ├── litestar==2.24.0 [requires: typing_extensions] (*)
 ├── nab==0.0.32 [requires: typing_extensions>=4.6]
-│   └── pipdeptree==4.2.16 [requires: nab>=0.0.19]
+│   └── pipdeptree==4.2.18 [requires: nab>=0.0.19]
 ├── nab-index==0.0.32 [requires: typing_extensions>=4.6]
 │   ├── nab==0.0.32 [requires: nab-index==0.0.32] (*)
 │   ├── nab-project==0.0.32 [requires: nab-index==0.0.32]
 │   │   ├── nab==0.0.32 [requires: nab-project==0.0.32] (*)
-│   │   └── pipdeptree==4.2.16 [requires: nab-project>=0.0.19]
-│   └── pipdeptree==4.2.16 [requires: nab-index>=0.0.19]
+│   │   └── pipdeptree==4.2.18 [requires: nab-project>=0.0.19]
+│   └── pipdeptree==4.2.18 [requires: nab-index>=0.0.19]
 ├── nab-project==0.0.32 [requires: typing_extensions>=4.6] (*)
 ├── nab-provider==0.0.32 [requires: typing_extensions>=4.6]
 │   ├── nab==0.0.32 [requires: nab-provider==0.0.32] (*)
@@ -3756,7 +3576,7 @@ typing_extensions==4.16.0
 ├── opentelemetry-semantic-conventions==0.66b2 [requires: typing_extensions>=4.5.0] (*)
 ├── polyfactory==2.22.2 [requires: typing_extensions>=4.6.0]
 │   └── litestar==2.24.0 [requires: polyfactory>=2.6.3] (*)
-├── pydantic==2.10.6 [requires: typing_extensions>=4.12.2]
+├── pydantic==2.14.2 [requires: typing_extensions>=4.16.0]
 │   ├── confection==0.1.5 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0]
 │   │   ├── thinc==8.3.8 [requires: confection>=0.0.1,<1.0.0]
 │   │   │   └── spacy==3.8.2 [requires: thinc>=8.3.0,<8.4.0]
@@ -3764,18 +3584,17 @@ typing_extensions==4.16.0
 │   │       └── spacy==3.8.2 [requires: weasel>=0.1.0,<0.5.0]
 │   ├── evidently==0.7.23 [requires: pydantic>=1.10.16]
 │   ├── fastapi==0.136.3 [requires: pydantic>=2.9.0] (*)
-│   ├── kedro-azureml==1.0.0 [requires: pydantic>=2.6.4,<2.11.0]
 │   ├── kedro-viz==12.6.0 [requires: pydantic>=2.0.0]
 │   ├── spacy==3.8.2 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0]
 │   ├── thinc==8.3.8 [requires: pydantic>=2.0.0,<3.0.0] (*)
 │   └── weasel==0.4.1 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0] (*)
-├── pydantic_core==2.27.2 [requires: typing_extensions>=4.6.0,!=4.7.0]
-│   └── pydantic==2.10.6 [requires: pydantic_core==2.27.2] (*)
+├── pydantic_core==2.50.2 [requires: typing_extensions>=4.16.0]
+│   └── pydantic==2.14.2 [requires: pydantic_core==2.50.2] (*)
 ├── pydash==8.0.5 [requires: typing_extensions>3.10,!=4.6.0]
-│   └── azure-ai-ml==1.31.0 [requires: pydash>=6.0.0,<9.0.0] (*)
+│   └── azure-ai-ml==1.31.0 [requires: pydash>=6.0.0,<9.0.0]
 ├── referencing==0.36.2 [requires: typing_extensions>=4.4.0]
 │   ├── jsonschema==4.25.1 [requires: referencing>=0.28.4]
-│   │   ├── azure-ai-ml==1.31.0 [requires: jsonschema>=4.0.0,<5.0.0] (*)
+│   │   ├── azure-ai-ml==1.31.0 [requires: jsonschema>=4.0.0,<5.0.0]
 │   │   ├── azureml-dataprep==5.1.6 [requires: jsonschema] (*)
 │   │   ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
 │   │   │   └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0] (*)
@@ -3799,18 +3618,31 @@ typing_extensions==4.16.0
 │   └── weasel==0.4.1 [requires: typer>=0.3.0,<1.0.0] (*)
 ├── typing-inspect==0.9.0 [requires: typing_extensions>=3.7.4]
 │   └── evidently==0.7.23 [requires: typing-inspect>=0.9.0]
-└── typing-inspection==0.4.2 [requires: typing_extensions>=4.12.0]
-    └── fastapi==0.136.3 [requires: typing-inspection>=0.4.2] (*)
+└── typing-inspection==0.4.4 [requires: typing_extensions>=4.15.0]
+    ├── fastapi==0.136.3 [requires: typing-inspection>=0.4.2] (*)
+    └── pydantic==2.14.2 [requires: typing-inspection>=0.4.4] (*)
 
 === typing-inspect ===
 typing-inspect==0.9.0
 └── evidently==0.7.23 [requires: typing-inspect>=0.9.0]
 
 === typing-inspection ===
-typing-inspection==0.4.2
-└── fastapi==0.136.3 [requires: typing-inspection>=0.4.2]
-    ├── kedro_fast_api==0.6.1 [requires: fastapi]
-    └── kedro-viz==12.6.0 [requires: fastapi>=0.100.0,<0.200.0]
+typing-inspection==0.4.4
+├── fastapi==0.136.3 [requires: typing-inspection>=0.4.2]
+│   ├── kedro_fast_api==0.6.1 [requires: fastapi]
+│   └── kedro-viz==12.6.0 [requires: fastapi>=0.100.0,<0.200.0]
+└── pydantic==2.14.2 [requires: typing-inspection>=0.4.4]
+    ├── confection==0.1.5 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0]
+    │   ├── thinc==8.3.8 [requires: confection>=0.0.1,<1.0.0]
+    │   │   └── spacy==3.8.2 [requires: thinc>=8.3.0,<8.4.0]
+    │   └── weasel==0.4.1 [requires: confection>=0.0.4,<0.2.0]
+    │       └── spacy==3.8.2 [requires: weasel>=0.1.0,<0.5.0]
+    ├── evidently==0.7.23 [requires: pydantic>=1.10.16]
+    ├── fastapi==0.136.3 [requires: pydantic>=2.9.0] (*)
+    ├── kedro-viz==12.6.0 [requires: pydantic>=2.0.0]
+    ├── spacy==3.8.2 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0]
+    ├── thinc==8.3.8 [requires: pydantic>=2.0.0,<3.0.0] (*)
+    └── weasel==0.4.1 [requires: pydantic>=1.7.4,!=1.8,!=1.8.1,<3.0.0] (*)
 
 === tzdata ===
 tzdata==2025.2
@@ -3851,51 +3683,47 @@ urllib3==2.8.0
 ├── evidently==0.7.23 [requires: urllib3>=1.26.19]
 ├── nab-index==0.0.32 [requires: urllib3>=2.0]
 │   ├── nab==0.0.32 [requires: nab-index==0.0.32]
-│   │   └── pipdeptree==4.2.16 [requires: nab>=0.0.19]
+│   │   └── pipdeptree==4.2.18 [requires: nab>=0.0.19]
 │   ├── nab-project==0.0.32 [requires: nab-index==0.0.32]
 │   │   ├── nab==0.0.32 [requires: nab-project==0.0.32] (*)
-│   │   └── pipdeptree==4.2.16 [requires: nab-project>=0.0.19]
-│   └── pipdeptree==4.2.16 [requires: nab-index>=0.0.19]
+│   │   └── pipdeptree==4.2.18 [requires: nab-project>=0.0.19]
+│   └── pipdeptree==4.2.18 [requires: nab-index>=0.0.19]
 └── requests==2.33.0 [requires: urllib3>=1.26,<3]
     ├── azure-core==1.38.0 [requires: requests>=2.21.0]
     │   ├── adlfs==2023.10.0 [requires: azure-core>=1.23.1,<2.0.0]
-    │   │   └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
     │   ├── azure-ai-ml==1.31.0 [requires: azure-core>=1.23.0]
-    │   │   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
     │   ├── azure-core-tracing-opentelemetry==1.0.0b13 [requires: azure-core>=1.24.0]
     │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-core-tracing-opentelemetry~=1.0.0b11]
-    │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry] (*)
+    │   │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
     │   ├── azure-identity==1.25.3 [requires: azure-core>=1.31.0]
-    │   │   ├── adlfs==2023.10.0 [requires: azure-identity] (*)
+    │   │   ├── adlfs==2023.10.0 [requires: azure-identity]
     │   │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-identity~=1.17]
     │   │   │   └── azure-monitor-opentelemetry==1.8.12 [requires: azure-monitor-opentelemetry-exporter~=1.0.0b59] (*)
     │   │   └── azureml-dataprep==5.1.6 [requires: azure-identity>=1.7.0]
     │   │       └── mltable==1.6.3 [requires: azureml-dataprep>=5.1.0a0,<5.5.0a0]
     │   ├── azure-mgmt-core==1.6.0 [requires: azure-core>=1.32.0]
-    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0] (*)
+    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-mgmt-core>=1.3.0]
     │   │   └── mltable==1.6.3 [requires: azure-mgmt-core>=1.3.0,<2.0.0]
     │   ├── azure-monitor-opentelemetry==1.8.12 [requires: azure-core>=1.38.0,<2.0.0] (*)
     │   ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: azure-core>=1.38.0,<2.0.0] (*)
     │   ├── azure-storage-blob==12.27.1 [requires: azure-core>=1.30.0]
-    │   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0] (*)
-    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0] (*)
+    │   │   ├── adlfs==2023.10.0 [requires: azure-storage-blob>=12.12.0]
+    │   │   ├── azure-ai-ml==1.31.0 [requires: azure-storage-blob>=12.10.0]
     │   │   └── azure-storage-file-datalake==12.17.0 [requires: azure-storage-blob>=12.23.0]
-    │   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0] (*)
+    │   │       └── azure-ai-ml==1.31.0 [requires: azure-storage-file-datalake>=12.2.0]
     │   ├── azure-storage-file-datalake==12.17.0 [requires: azure-core>=1.30.0] (*)
     │   ├── azure-storage-file-share==12.26.0 [requires: azure-core>=1.37.0]
-    │   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share] (*)
+    │   │   └── azure-ai-ml==1.31.0 [requires: azure-storage-file-share]
     │   ├── mltable==1.6.3 [requires: azure-core>=1.8.0,!=1.22.0,<2.0.0]
     │   └── msrest==0.7.1 [requires: azure-core>=1.24.0]
     │       ├── azure-monitor-opentelemetry-exporter==1.0.0b59 [requires: msrest>=0.6.10] (*)
     │       └── mltable==1.6.3 [requires: msrest>=0.6.18]
     ├── azure-datalake-store==0.0.53 [requires: requests>=2.20.0]
-    │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1] (*)
+    │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
     ├── cookiecutter==2.6.0 [requires: requests>=2.23.0]
     │   └── kedro==1.3.0 [requires: cookiecutter>=2.1.1,<3.0]
-    │       ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
     │       ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
     │       ├── kedro-datasets==10.0.0 [requires: kedro>=1.0.0rc1,<2.0.0]
-    │       │   └── kedro-azureml==1.0.0 [requires: kedro-datasets>=1.0.0]
     │       ├── kedro-docker==0.7.0 [requires: kedro>=0.16.0,<2.0.0]
     │       ├── kedro_fast_api==0.6.1 [requires: kedro>=0.16]
     │       ├── kedro-telemetry==0.7.0 [requires: kedro>=0.18.0,<2.0.0]
@@ -4043,7 +3871,6 @@ wrapt==1.17.3
 │   │   └── opentelemetry-instrumentation-fastapi==0.66b2 [requires: opentelemetry-instrumentation-asgi==0.66b2]
 │   │       └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-fastapi>=0.66b1,<0.67b0]
 │   │           └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
-│   │               └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 │   ├── opentelemetry-instrumentation-dbapi==0.66b2 [requires: opentelemetry-instrumentation==0.66b2]
 │   │   └── opentelemetry-instrumentation-psycopg2==0.66b2 [requires: opentelemetry-instrumentation-dbapi==0.66b2]
 │   │       └── azure-monitor-opentelemetry==1.8.12 [requires: opentelemetry-instrumentation-psycopg2>=0.66b1,<0.67b0] (*)
@@ -4079,7 +3906,6 @@ wrapt==1.17.3
 yarl==1.25.1
 └── aiohttp==3.14.5 [requires: yarl>=1.25.1,<2.0]
     └── adlfs==2023.10.0 [requires: aiohttp>=3.7.0]
-        └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
 
 === zipp ===
 zipp==3.23.0

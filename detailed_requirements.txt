@@ -5,8 +5,7 @@
 #    pip-compile --output-file=detailed_requirements.txt requirements.in
 #
 adlfs==2023.10.0
-    # via
-    #   kedro-azureml
+    # via -r requirements.in
 aiofiles==24.1.0
     # via
     #   kedro-viz
@@ -70,8 +69,7 @@ attrs==25.4.0
     #   kedro
     #   referencing
 azure-ai-ml==1.31.0
-    # via
-    #   kedro-azureml
+    # via -r requirements.in
 azure-common==1.1.28
     # via
     #   azure-ai-ml
@@ -134,8 +132,7 @@ babel==2.17.0
     # via
     #   jupyterlab-server
 backoff==2.2.1
-    # via
-    #   kedro-azureml
+    # via -r requirements.in
 beautifulsoup4==4.13.5
     # via
     #   nbconvert
@@ -196,7 +193,6 @@ cloudpathlib==0.19.0
 cloudpickle==2.2.1
     # via
     #   azureml-dataprep
-    #   kedro-azureml
 colorama==0.4.6
     # via
     #   azure-ai-ml
@@ -436,20 +432,16 @@ jupyterlab-server==2.28.0
     #   notebook
 kedro==1.3.0
     # via
-    #   kedro-azureml
     #   kedro-boot
     #   kedro-datasets
     #   kedro-docker
     #   kedro-fast-api
     #   kedro-telemetry
     #   kedro-viz
-kedro-azureml==1.0.0
-    # via -r requirements.in
 kedro-boot==0.3.0
     # via -r requirements.in
 kedro-datasets==10.0.0
-    # via
-    #   kedro-azureml
+    # via -r requirements.in
 kedro-docker==0.7.0
     # via -r requirements.in
 kedro-fast-api==0.6.1
@@ -806,22 +798,20 @@ pure-eval==0.2.3
 pyarrow==26.0.0
     # via
     #   azureml-dataprep
-    #   kedro-azureml
     #   pandas
 pycparser==2.23
     # via
     #   cffi
-pydantic==2.10.6
+pydantic==2.14.2
     # via
     #   confection
     #   evidently
     #   fastapi
-    #   kedro-azureml
     #   kedro-viz
     #   spacy
     #   thinc
     #   weasel
-pydantic-core==2.27.2
+pydantic-core==2.50.2
     # via
     #   pydantic
 pydash==8.0.5
@@ -1125,9 +1115,10 @@ typing-extensions==4.16.0
 typing-inspect==0.9.0
     # via
     #   evidently
-typing-inspection==0.4.2
+typing-inspection==0.4.4
     # via
     #   fastapi
+    #   pydantic
 tzdata==2025.2
     # via
     #   faker
