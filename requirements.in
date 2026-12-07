@@ -321,7 +321,7 @@ propcache==0.4.1
     # Accelerated property cache for Python 3.9+
 pydantic==2.10.6
     # Data validation using Python type hints
-pydantic-core==2.50.2
+pydantic-core==2.27.2
     # Core validation logic for Pydantic (written in Rust)
 pygments==2.20.0
     # Syntax highlighting package
