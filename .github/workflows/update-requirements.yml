@@ -23,7 +23,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # actions/setup-python is not needed — the container already has Python 3.11.
+      # actions/setup-python is not needed — the container already has Python 3.12.
       # Cache key includes 'devcontainer' to avoid collisions with any old ubuntu runner caches.
       - name: Cache pip packages
         uses: actions/cache@v4
