@@ -1,4 +1,4 @@
-Automated update to requirements files following changes to `requirements.in` in commit 7e9de865fd4637a2704ce8a9babe6c06ecc97aa3.
+Automated update to requirements files following changes to `requirements.in` in commit 117617099de4b2977d74c47dacafa07ec3f6320e.
 
 **Files updated:**
 - `detailed_requirements.txt` — full pinned dependency graph (pip-compile output)
@@ -57,7 +57,7 @@ A minimal kedro pipeline and kedro-azureml import test ran against the compiled 
 
 ```
 ============================= test session starts ==============================
-platform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/py-utils/venvs/pytest/bin/python
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/py-utils/venvs/pytest/bin/python
 cachedir: .pytest_cache
 rootdir: /__w/kedro-azureml-python-pkg-mgmt/kedro-azureml-python-pkg-mgmt
 plugins: mock-2.0.0, Faker-37.8.0, anyio-4.15.1, cov-6.3.0
@@ -68,13 +68,13 @@ tests/smoke/test_kedro_pipeline.py::test_kedro_azureml_imports PASSED    [ 66%]
 tests/smoke/test_kedro_pipeline.py::test_pipeline_runs_locally PASSED    [100%]
 
 =============================== warnings summary ===============================
-../../../usr/local/lib/python3.11/site-packages/pytest_mock/plugin.py:200
-  /usr/local/lib/python3.11/site-packages/pytest_mock/plugin.py:200: PytestRemovedIn10Warning: @pytest.yield_fixture is deprecated.
+../../../usr/local/lib/python3.12/site-packages/pytest_mock/plugin.py:200
+  /usr/local/lib/python3.12/site-packages/pytest_mock/plugin.py:200: PytestRemovedIn10Warning: @pytest.yield_fixture is deprecated.
   Use @pytest.fixture instead; they are the same.
     @pytest.yield_fixture
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-========================= 3 passed, 1 warning in 0.47s =========================
+========================= 3 passed, 1 warning in 0.60s =========================
 ```
 
 </details>
