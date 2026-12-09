@@ -1,4 +1,4 @@
-Automated update to requirements files following changes to `requirements.in` in commit 0edba156fa8b7fd161e8eca7c7b18433d5ee6a31.
+Automated update to requirements files following changes to `requirements.in` in commit 4527bd32bea139be1c91a7549bb2b333ff2c8842.
 
 **Files updated:**
 - `detailed_requirements.txt` — full pinned dependency graph (pip-compile output)
@@ -75,7 +75,7 @@ tests/smoke/test_kedro_pipeline.py::test_pipeline_runs_locally PASSED    [100%]
     @pytest.yield_fixture
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-========================= 3 passed, 1 warning in 0.59s =========================
+========================= 3 passed, 1 warning in 0.58s =========================
 ```
 
 </details>
