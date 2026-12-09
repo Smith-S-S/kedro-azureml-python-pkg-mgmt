@@ -281,7 +281,7 @@ charset-normalizer==3.4.4
     # Fast and modern character encoding detector
 cloudpickle==2.2.1
     # Extended pickling support for Python objects
-dynaconf==3.2.13
+dynaconf==3.3.5
     # Dynamic configuration management for Python
 fastjsonschema==2.21.2
     # High-performance JSON schema validation
@@ -439,7 +439,7 @@ colorama==0.4.6
     # Cross-platform colored terminal text
 distro==1.9.0
     # OS information provider
-filelock==4.2.4
+filelock==4.4.0
     # Platform-independent file locking
 fsspec==2026.9.0
     # Filesystem specification (interface for various storage backends)
@@ -509,7 +509,7 @@ argon2-cffi==25.1.0
     # Secure password hashing algorithm (Argon2) for Python
 argon2-cffi-bindings==25.1.0
     # Low-level CFFI bindings for Argon2
-bleach==6.4.0
+#bleach==6.4.0
     # HTML sanitization library to prevent XSS attacks
 certifi==2026.10.23
     # Python package for providing Mozilla's CA Bundle
