@@ -278,7 +278,7 @@ fastapi-cli==0.0.5
 fastjsonschema==2.21.2
     # via
     #   nbformat
-filelock==4.4.0
+filelock==4.4.1
     # via
     #   iterative-telemetry
 fonttools==4.61.0
