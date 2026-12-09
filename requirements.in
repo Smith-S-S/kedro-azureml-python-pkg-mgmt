@@ -281,7 +281,7 @@ charset-normalizer==3.4.4
     # Fast and modern character encoding detector
 cloudpickle==2.2.1
     # Extended pickling support for Python objects
-dynaconf==3.3.5
+dynaconf==3.2.13
     # Dynamic configuration management for Python
 fastjsonschema==2.21.2
     # High-performance JSON schema validation
