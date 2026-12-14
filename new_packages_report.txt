@@ -1,9 +1,8 @@
-8 package(s) resolved by pip-compile are not listed in requirements.in:
+7 package(s) resolved by pip-compile are not listed in requirements.in:
   - deprecation
   - jupyter-builder
   - opentelemetry-proto
   - protobuf
-  - turbohtml
   - ujson
   - uuid6
   - werkzeug

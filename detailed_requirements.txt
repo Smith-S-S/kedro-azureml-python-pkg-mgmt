@@ -1077,7 +1077,8 @@ traitlets==5.14.3
     #   nbconvert
     #   nbformat
 turbohtml==1.17.2
-    # via nbconvert
+    # via
+    #   nbconvert
 typer==0.12.5
     # via
     #   evidently
