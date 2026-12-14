@@ -1,4 +1,4 @@
-Automated update to requirements files following changes to `requirements.in` in commit 3714d4e8e888b8c09e3e608e44cd9a5eee57dfd2.
+Automated update to requirements files following changes to `requirements.in` in commit bbdf8cc0c62aac5e3c64ef87b6380b3022bbeb26.
 
 **Files updated:**
 - `detailed_requirements.txt` — full pinned dependency graph (pip-compile output)
@@ -32,12 +32,11 @@ Packages that pip-compile resolved but that are not listed anywhere in `requirem
 <summary>Details</summary>
 
 ```
-8 package(s) resolved by pip-compile are not listed in requirements.in:
+7 package(s) resolved by pip-compile are not listed in requirements.in:
   - deprecation
   - jupyter-builder
   - opentelemetry-proto
   - protobuf
-  - turbohtml
   - ujson
   - uuid6
   - werkzeug
@@ -75,7 +74,7 @@ tests/smoke/test_kedro_pipeline.py::test_pipeline_runs_locally PASSED    [100%]
     @pytest.yield_fixture
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-========================= 3 passed, 1 warning in 0.59s =========================
+========================= 3 passed, 1 warning in 0.55s =========================
 ```
 
 </details>
