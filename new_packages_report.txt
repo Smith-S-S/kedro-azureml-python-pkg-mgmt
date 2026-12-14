@@ -1,9 +1,9 @@
 8 package(s) resolved by pip-compile are not listed in requirements.in:
-  - bleach
   - deprecation
   - jupyter-builder
   - opentelemetry-proto
   - protobuf
+  - turbohtml
   - ujson
   - uuid6
   - werkzeug
