@@ -138,7 +138,7 @@ matplotlib-inline==0.1.7
     # Inline backend for Matplotlib in Jupyter
 nbclient==0.10.2
     # Client for executing Jupyter Notebooks
-nbconvert==7.17.2
+nbconvert==7.18.0
     # Converting Jupyter Notebooks to other formats (PDF, HTML)
 nbformat==5.10.4
     # The Jupyter Notebook format API
