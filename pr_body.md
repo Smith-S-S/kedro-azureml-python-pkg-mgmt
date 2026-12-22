@@ -1,4 +1,4 @@
-Automated update to requirements files following changes to `requirements.in` in commit e87a7523daca427b748b29c1371966530c41b751.
+Automated update to requirements files following changes to `requirements.in` in commit 85adba043db75d439656d24169a8a08f4961e7c6.
 
 **Files updated:**
 - `detailed_requirements.txt` — full pinned dependency graph (pip-compile output)
@@ -60,7 +60,7 @@ A minimal kedro pipeline and kedro-azureml import test ran against the compiled 
 platform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/py-utils/venvs/pytest/bin/python
 cachedir: .pytest_cache
 rootdir: /__w/kedro-azureml-python-pkg-mgmt/kedro-azureml-python-pkg-mgmt
-plugins: mock-2.0.0, Faker-37.8.0, cov-6.3.0, anyio-4.15.1
+plugins: cov-6.3.0, mock-2.0.0, anyio-4.15.1, Faker-37.8.0
 collecting ... collected 3 items
 
 tests/smoke/test_kedro_pipeline.py::test_kedro_core_imports PASSED       [ 33%]
@@ -74,7 +74,7 @@ tests/smoke/test_kedro_pipeline.py::test_pipeline_runs_locally PASSED    [100%]
     @pytest.yield_fixture
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-========================= 3 passed, 1 warning in 0.40s =========================
+========================= 3 passed, 1 warning in 0.59s =========================
 ```
 
 </details>
