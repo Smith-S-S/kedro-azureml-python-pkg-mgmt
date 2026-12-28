@@ -231,7 +231,7 @@ httptools==0.6.3
     # Fast HTTP parser
 httpx==0.28.1
     # Next-generation HTTP client (sync and async)
-idna==3.16
+idna==3.22
     # Internationalized Domain Names in Applications (IDNA)
 litestar==2.24.0
     # Production-ready ASGI framework (formerly Starlite)
