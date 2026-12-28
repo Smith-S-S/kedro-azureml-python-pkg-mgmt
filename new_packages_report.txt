@@ -1,8 +1,11 @@
-7 package(s) resolved by pip-compile are not listed in requirements.in:
+10 package(s) resolved by pip-compile are not listed in requirements.in:
   - deprecation
+  - httpcore2
+  - httpx2
   - jupyter-builder
   - opentelemetry-proto
   - protobuf
+  - truststore
   - ujson
   - uuid6
   - werkzeug
