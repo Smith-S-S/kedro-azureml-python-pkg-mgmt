@@ -133,7 +133,7 @@ jupyterlab==4.7.0
     # The next-generation user interface for Project Jupyter
 jupyterlab-pygments==0.3.0
     # Pygments theme for JupyterLab syntax highlighting
-jupyterlab-server==2.28.0
+jupyterlab-server==2.29.0
     # Server components for JupyterLab
 matplotlib-inline==0.1.7
     # Inline backend for Matplotlib in Jupyter
