@@ -316,17 +316,19 @@ h11==0.16.0
 httpcore==1.0.9
     # via
     #   httpx
-httpcore2==2.3.0
-    # via httpx2
+httpcore2==2.18.2
+    # via
+    #   httpx2
 httptools==0.6.3
     # via
     #   uvicorn
 httpx==0.28.1
     # via
     #   litestar
-httpx2==2.3.0
-    # via jupyterlab
-idna==3.16
+httpx2==2.18.2
+    # via
+    #   jupyterlab
+idna==3.22
     # via
     #   anyio
     #   email-validator
@@ -1113,6 +1115,7 @@ typing-extensions==4.16.0
     #   cross-web
     #   exceptiongroup
     #   fastapi
+    #   httpx2
     #   ipython
     #   jupyterlab
     #   kedro
