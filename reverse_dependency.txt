@@ -69,23 +69,24 @@ anyconfig==0.10.1
 === anyio ===
 anyio==4.15.1
 ├── httpx==0.28.1 [requires: anyio]
-│   ├── jupyterlab==4.6.4 [requires: httpx>=0.25.0,<1]
-│   │   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
 │   └── litestar==2.24.0 [requires: httpx>=0.22]
 │       └── evidently==0.7.23 [requires: litestar>=2.19.0]
+├── httpx2==2.3.0 [requires: anyio]
+│   └── jupyterlab==4.7.0 [requires: httpx2>=2,<3]
+│       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 ├── jupyter_server==2.21.1 [requires: anyio>=3.1.0]
 │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-│   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+│   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 ├── litestar==2.24.0 [requires: anyio>=3] (*)
-├── starlette==1.3.1 [requires: anyio>=3.6.2,<5]
+├── starlette==1.11.2 [requires: anyio>=4.0.0,<5]
 │   └── fastapi==0.136.3 [requires: starlette>=0.46.0]
 │       ├── kedro_fast_api==0.6.1 [requires: fastapi]
 │       └── kedro-viz==12.6.0 [requires: fastapi>=0.100.0,<0.200.0]
@@ -116,32 +117,32 @@ appdirs==1.4.4
 argon2-cffi==25.1.0
 └── jupyter_server==2.21.1 [requires: argon2-cffi>=21.1]
     ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-        ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-        └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+        ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+        └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === argon2-cffi-bindings ===
 argon2-cffi-bindings==25.1.0
 └── argon2-cffi==25.1.0 [requires: argon2-cffi-bindings]
     └── jupyter_server==2.21.1 [requires: argon2-cffi>=21.1]
         ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-        │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-        ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-        ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-        │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-        │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-        ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+        │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+        ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+        ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+        │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+        │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+        ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
         └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-            ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-            └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+            ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+            └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === arrow ===
 arrow==1.3.0
@@ -162,16 +163,16 @@ arrow==1.3.0
         └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
             └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
                 ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-                │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-                │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-                ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-                ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-                │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-                │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-                ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+                │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+                │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+                ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+                ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+                │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+                │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+                ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
                 └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-                    ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-                    └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+                    ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+                    └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === asgiref ===
 asgiref==3.11.0
@@ -186,14 +187,14 @@ asttokens==3.0.0
 └── stack-data==0.6.3 [requires: asttokens>=2.1.0]
     └── ipython==8.37.0 [requires: stack-data]
         ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-        │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+        │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
         └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 
 === async-lru ===
 async-lru==2.0.5
-└── jupyterlab==4.6.4 [requires: async-lru>=1.0.0]
-    └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+└── jupyterlab==4.7.0 [requires: async-lru>=2.0.0]
+    └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 
 === async-timeout ===
 async-timeout==5.0.1
@@ -211,17 +212,17 @@ attrs==25.4.0
 │   ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
 │   │   └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
 │   │       ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │       │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│   │       │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│   │       ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │       ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │       │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │       │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │       ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │       │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│   │       │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│   │       ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │       ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │       │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │       │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │       ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │       └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │           ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │           └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
-│   ├── jupyterlab_server==2.28.0 [requires: jsonschema>=4.18.0] (*)
+│   │           ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │           └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
+│   ├── jupyterlab_server==2.29.0 [requires: jsonschema>=4.18.0] (*)
 │   ├── mltable==1.6.3 [requires: jsonschema>=4.0.0,<5.0.0]
 │   └── nbformat==5.10.4 [requires: jsonschema>=2.6]
 │       ├── jupyter_server==2.21.1 [requires: nbformat>=5.3.0] (*)
@@ -362,10 +363,10 @@ azureml-dataprep-rslex==2.22.4
 
 === babel ===
 babel==2.17.0
-└── jupyterlab_server==2.28.0 [requires: babel>=2.10]
-    ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3]
-    │   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
+└── jupyterlab_server==2.29.0 [requires: babel>=2.10]
+    ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    │   └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
 
 === backoff ===
 backoff==2.2.1
@@ -376,16 +377,16 @@ beautifulsoup4==4.13.5
 └── nbconvert==7.18.0 [requires: beautifulsoup4]
     └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4]
         ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-        │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-        ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-        ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-        │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-        │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-        ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+        │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+        ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+        ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+        │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+        │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+        ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
         └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-            ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-            └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+            ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+            └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === binaryornot ===
 binaryornot==0.4.4
@@ -444,8 +445,6 @@ certifi==2026.10.23
 ├── evidently==0.7.23 [requires: certifi>=2024.7.4]
 ├── httpcore==1.0.9 [requires: certifi]
 │   └── httpx==0.28.1 [requires: httpcore==1.*]
-│       ├── jupyterlab==4.6.4 [requires: httpx>=0.25.0,<1]
-│       │   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
 │       └── litestar==2.24.0 [requires: httpx>=0.22]
 │           └── evidently==0.7.23 [requires: litestar>=2.19.0]
 ├── httpx==0.28.1 [requires: certifi] (*)
@@ -499,9 +498,10 @@ certifi==2026.10.23
     ├── evidently==0.7.23 [requires: requests>=2.32.0]
     ├── iterative-telemetry==0.0.8 [requires: requests]
     │   └── evidently==0.7.23 [requires: iterative-telemetry>=0.0.5]
-    ├── jupyterlab_server==2.28.0 [requires: requests>=2.31]
-    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
+    ├── jupyterlab_server==2.29.0 [requires: requests>=2.31]
+    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    │   │   └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
     ├── kedro-telemetry==0.7.0 [requires: requests~=2.20] (*)
     ├── msal==1.37.0 [requires: requests>=2.0.0,<3]
     │   ├── azure-datalake-store==0.0.53 [requires: msal>=1.16.0,<2] (*)
@@ -521,16 +521,16 @@ cffi==2.0.0
 │   └── argon2-cffi==25.1.0 [requires: argon2-cffi-bindings]
 │       └── jupyter_server==2.21.1 [requires: argon2-cffi>=21.1]
 │           ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│           │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│           │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│           ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│           ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│           │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│           │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│           ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│           │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│           │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│           ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│           ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│           │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│           │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│           ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │           └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│               ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│               └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│               ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│               └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 ├── azure-datalake-store==0.0.53 [requires: cffi]
 │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
 │       └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
@@ -627,10 +627,10 @@ charset-normalizer==3.4.4
     ├── evidently==0.7.23 [requires: requests>=2.32.0]
     ├── iterative-telemetry==0.0.8 [requires: requests]
     │   └── evidently==0.7.23 [requires: iterative-telemetry>=0.0.5]
-    ├── jupyterlab_server==2.28.0 [requires: requests>=2.31]
-    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3]
-    │   │   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
+    ├── jupyterlab_server==2.29.0 [requires: requests>=2.31]
+    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    │   │   └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
     ├── kedro-telemetry==0.7.0 [requires: requests~=2.20] (*)
     ├── msal==1.37.0 [requires: requests>=2.0.0,<3]
     │   ├── azure-datalake-store==0.0.53 [requires: msal>=1.16.0,<2] (*)
@@ -704,8 +704,8 @@ colorama==0.4.6
 === comm ===
 comm==0.2.3
 └── ipykernel==6.30.1 [requires: comm>=0.1.1]
-    └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-        └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+    └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+        └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 
 === confection ===
 confection==0.1.5
@@ -739,7 +739,7 @@ coverage==7.6.4
 
 === cross-web ===
 cross-web==0.7.0
-└── strawberry-graphql==0.346.1 [requires: cross-web>=0.6.0]
+└── strawberry-graphql==0.348.0 [requires: cross-web>=0.6.0]
 
 === cryptography ===
 cryptography==50.0.0
@@ -787,15 +787,15 @@ cymem==2.0.11
 === debugpy ===
 debugpy==1.8.17
 └── ipykernel==6.30.1 [requires: debugpy>=1.6.5]
-    └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-        └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+    └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+        └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 
 === decorator ===
 decorator==5.2.1
 └── ipython==8.37.0 [requires: decorator]
     ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-    │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+    │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
     └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 
 === defusedxml ===
@@ -803,16 +803,16 @@ defusedxml==0.7.1
 ├── nbconvert==7.18.0 [requires: defusedxml]
 │   └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4]
 │       ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│       │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│       │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│       ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│       ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│       │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│       │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│       ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│       │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│       │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│       ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│       ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│       │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│       │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│       ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │       └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│           ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│           └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│           ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│           └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 └── nltk==3.10.4 [requires: defusedxml]
     └── evidently==0.7.23 [requires: nltk>=3.6.7]
 
@@ -858,8 +858,8 @@ executing==2.2.1
 └── stack-data==0.6.3 [requires: executing>=1.2.0]
     └── ipython==8.37.0 [requires: stack-data]
         ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-        │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+        │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
         └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 
 === faker ===
@@ -881,16 +881,16 @@ fastjsonschema==2.21.2
 └── nbformat==5.10.4 [requires: fastjsonschema>=2.15]
     ├── jupyter_server==2.21.1 [requires: nbformat>=5.3.0]
     │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    │   │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    │   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    │   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    │   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    │   │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    │   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    │   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    │   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-    │       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-    │       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+    │       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+    │       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
     ├── nbclient==0.10.2 [requires: nbformat>=5.1]
     │   └── nbconvert==7.18.0 [requires: nbclient>=0.5.0]
     │       └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
@@ -912,16 +912,16 @@ fqdn==1.5.1
     └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
         └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
             ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-            │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-            │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-            ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-            ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-            │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-            │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-            ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+            │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+            │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+            ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+            ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+            │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+            │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+            ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
             └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-                ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-                └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+                ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+                └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === frozenlist ===
 frozenlist==1.8.0
@@ -980,7 +980,7 @@ GitPython==3.2.1
 
 === graphql-core ===
 graphql-core==3.3.2
-└── strawberry-graphql==0.346.1 [requires: graphql-core>=3.3.0,<3.4.0]
+└── strawberry-graphql==0.348.0 [requires: graphql-core>=3.3.0,<3.4.0]
 
 === greenlet ===
 greenlet==3.2.4
@@ -990,10 +990,12 @@ greenlet==3.2.4
 h11==0.16.0
 ├── httpcore==1.0.9 [requires: h11>=0.16]
 │   └── httpx==0.28.1 [requires: httpcore==1.*]
-│       ├── jupyterlab==4.6.4 [requires: httpx>=0.25.0,<1]
-│       │   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
 │       └── litestar==2.24.0 [requires: httpx>=0.22]
 │           └── evidently==0.7.23 [requires: litestar>=2.19.0]
+├── httpcore2==2.3.0 [requires: h11>=0.16]
+│   └── httpx2==2.3.0 [requires: httpcore2==2.3.0]
+│       └── jupyterlab==4.7.0 [requires: httpx2>=2,<3]
+│           └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 └── uvicorn==0.35.0 [requires: h11>=0.8]
     ├── evidently==0.7.23 [requires: uvicorn>=0.22.0]
     ├── fastapi-cli==0.0.5 [requires: uvicorn>=0.15.0]
@@ -1003,10 +1005,14 @@ h11==0.16.0
 === httpcore ===
 httpcore==1.0.9
 └── httpx==0.28.1 [requires: httpcore==1.*]
-    ├── jupyterlab==4.6.4 [requires: httpx>=0.25.0,<1]
-    │   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
     └── litestar==2.24.0 [requires: httpx>=0.22]
         └── evidently==0.7.23 [requires: litestar>=2.19.0]
+
+=== httpcore2 ===
+httpcore2==2.3.0
+└── httpx2==2.3.0 [requires: httpcore2==2.3.0]
+    └── jupyterlab==4.7.0 [requires: httpx2>=2,<3]
+        └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 
 === httptools ===
 httptools==0.6.3
@@ -1017,32 +1023,36 @@ httptools==0.6.3
 
 === httpx ===
 httpx==0.28.1
-├── jupyterlab==4.6.4 [requires: httpx>=0.25.0,<1]
-│   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
 └── litestar==2.24.0 [requires: httpx>=0.22]
     └── evidently==0.7.23 [requires: litestar>=2.19.0]
+
+=== httpx2 ===
+httpx2==2.3.0
+└── jupyterlab==4.7.0 [requires: httpx2>=2,<3]
+    └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 
 === idna ===
 idna==3.16
 ├── anyio==4.15.1 [requires: idna>=2.8]
 │   ├── httpx==0.28.1 [requires: anyio]
-│   │   ├── jupyterlab==4.6.4 [requires: httpx>=0.25.0,<1]
-│   │   │   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
 │   │   └── litestar==2.24.0 [requires: httpx>=0.22]
 │   │       └── evidently==0.7.23 [requires: litestar>=2.19.0]
+│   ├── httpx2==2.3.0 [requires: anyio]
+│   │   └── jupyterlab==4.7.0 [requires: httpx2>=2,<3]
+│   │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 │   ├── jupyter_server==2.21.1 [requires: anyio>=3.1.0]
 │   │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-│   │   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+│   │   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│   │       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 │   ├── litestar==2.24.0 [requires: anyio>=3] (*)
-│   ├── starlette==1.3.1 [requires: anyio>=3.6.2,<5]
+│   ├── starlette==1.11.2 [requires: anyio>=4.0.0,<5]
 │   │   └── fastapi==0.136.3 [requires: starlette>=0.46.0]
 │   │       ├── kedro_fast_api==0.6.1 [requires: fastapi]
 │   │       └── kedro-viz==12.6.0 [requires: fastapi>=0.100.0,<0.200.0]
@@ -1054,6 +1064,7 @@ idna==3.16
 │           └── kedro-viz==12.6.0 [requires: uvicorn>=0.30.0,<1.0]
 ├── email_validator==2.2.0 [requires: idna>=2.0.0]
 ├── httpx==0.28.1 [requires: idna] (*)
+├── httpx2==2.3.0 [requires: idna] (*)
 ├── jsonschema==4.25.1 [requires: idna, extra: format-nongpl]
 │   └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
 │       └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0] (*)
@@ -1106,7 +1117,7 @@ idna==3.16
 │   ├── evidently==0.7.23 [requires: requests>=2.32.0]
 │   ├── iterative-telemetry==0.0.8 [requires: requests]
 │   │   └── evidently==0.7.23 [requires: iterative-telemetry>=0.0.5]
-│   ├── jupyterlab_server==2.28.0 [requires: requests>=2.31] (*)
+│   ├── jupyterlab_server==2.29.0 [requires: requests>=2.31] (*)
 │   ├── kedro-telemetry==0.7.0 [requires: requests~=2.20] (*)
 │   ├── msal==1.37.0 [requires: requests>=2.0.0,<3]
 │   │   ├── azure-datalake-store==0.0.53 [requires: msal>=1.16.0,<2] (*)
@@ -1134,14 +1145,14 @@ iniconfig==2.1.0
 
 === ipykernel ===
 ipykernel==6.30.1
-└── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-    └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+└── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+    └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 
 === ipython ===
 ipython==8.37.0
 ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-│   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-│       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+│   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+│       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 
 === isodate ===
@@ -1169,16 +1180,16 @@ isoduration==20.11.0
     └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
         └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
             ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-            │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-            │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-            ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-            ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-            │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-            │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-            ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+            │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+            │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+            ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+            ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+            │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+            │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+            ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
             └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-                ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-                └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+                ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+                └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === iterative-telemetry ===
 iterative-telemetry==0.0.8
@@ -1188,8 +1199,8 @@ iterative-telemetry==0.0.8
 jedi==0.19.2
 └── ipython==8.37.0 [requires: jedi>=0.16]
     ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-    │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+    │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
     └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 
 === jinja2 ===
@@ -1208,18 +1219,18 @@ Jinja2==3.1.6
 │       └── kedro-viz==12.6.0 [requires: kedro>=1.0.0]
 ├── jupyter_server==2.21.1 [requires: Jinja2>=3.0.3]
 │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│   │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│   │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
-├── jupyterlab==4.6.4 [requires: Jinja2>=3.0.3] (*)
-├── jupyterlab_server==2.28.0 [requires: Jinja2>=3.0.3] (*)
+│       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
+├── jupyterlab==4.7.0 [requires: Jinja2>=3.0.3] (*)
+├── jupyterlab_server==2.29.0 [requires: Jinja2>=3.0.3] (*)
 ├── nbconvert==7.18.0 [requires: Jinja2>=3.0]
 │   └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
 └── spacy==3.8.2 [requires: Jinja2]
@@ -1233,10 +1244,10 @@ joblib==1.5.2
 
 === json5 ===
 json5==0.12.1
-└── jupyterlab_server==2.28.0 [requires: json5>=0.9.0]
-    ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3]
-    │   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
+└── jupyterlab_server==2.29.0 [requires: json5>=0.9.0]
+    ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    │   └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
 
 === jsonpointer ===
 jsonpointer==3.0.0
@@ -1244,16 +1255,16 @@ jsonpointer==3.0.0
     └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
         └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
             ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-            │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-            │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-            ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-            ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-            │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-            │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-            ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+            │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+            │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+            ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+            ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+            │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+            │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+            ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
             └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-                ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-                └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+                ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+                └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === jsonschema ===
 jsonschema==4.25.1
@@ -1264,17 +1275,17 @@ jsonschema==4.25.1
 ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
 │   └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
 │       ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│       │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│       │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│       ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│       ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│       │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│       │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│       ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│       │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│       │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│       ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│       ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│       │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│       │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│       ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │       └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│           ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│           └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
-├── jupyterlab_server==2.28.0 [requires: jsonschema>=4.18.0] (*)
+│           ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│           └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
+├── jupyterlab_server==2.29.0 [requires: jsonschema>=4.18.0] (*)
 ├── mltable==1.6.3 [requires: jsonschema>=4.0.0,<5.0.0]
 └── nbformat==5.10.4 [requires: jsonschema>=2.6]
     ├── jupyter_server==2.21.1 [requires: nbformat>=5.3.0] (*)
@@ -1293,17 +1304,17 @@ jsonschema-specifications==2025.9.1
     ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
     │   └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
     │       ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │       │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    │       │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    │       ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    │       ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │       │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │       │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    │       ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │       │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    │       │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    │       ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    │       ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │       │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │       │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    │       ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     │       └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-    │           ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-    │           └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
-    ├── jupyterlab_server==2.28.0 [requires: jsonschema>=4.18.0] (*)
+    │           ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+    │           └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
+    ├── jupyterlab_server==2.29.0 [requires: jsonschema>=4.18.0] (*)
     ├── mltable==1.6.3 [requires: jsonschema>=4.0.0,<5.0.0]
     └── nbformat==5.10.4 [requires: jsonschema>=2.6]
         ├── jupyter_server==2.21.1 [requires: nbformat>=5.3.0] (*)
@@ -1313,27 +1324,27 @@ jsonschema-specifications==2025.9.1
         └── nbconvert==7.18.0 [requires: nbformat>=5.7] (*)
 
 === jupyter-builder ===
-jupyter_builder==1.0.2
-├── jupyterlab==4.6.4 [requires: jupyter_builder>=1.0.2]
-│   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-└── notebook==7.6.3 [requires: jupyter_builder>=1.0.2,<2]
+jupyter_builder==1.4.0
+├── jupyterlab==4.7.0 [requires: jupyter_builder>=1.4.0]
+│   └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+└── notebook==7.7.0 [requires: jupyter_builder>=1.4.0,<2]
 
 === jupyter-client ===
 jupyter_client==8.6.3
 ├── ipykernel==6.30.1 [requires: jupyter_client>=8.0.0]
-│   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-│       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+│   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+│       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 ├── jupyter_server==2.21.1 [requires: jupyter_client>=7.4.4]
 │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-│   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+│   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 └── nbclient==0.10.2 [requires: jupyter_client>=6.1.12]
     └── nbconvert==7.18.0 [requires: nbclient>=0.5.0]
         └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
@@ -1341,29 +1352,29 @@ jupyter_client==8.6.3
 === jupyter-core ===
 jupyter_core==5.8.1
 ├── ipykernel==6.30.1 [requires: jupyter_core>=4.12,!=5.0.*]
-│   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-│       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-├── jupyter_builder==1.0.2 [requires: jupyter_core]
-│   ├── jupyterlab==4.6.4 [requires: jupyter_builder>=1.0.2] (*)
-│   └── notebook==7.6.3 [requires: jupyter_builder>=1.0.2,<2]
+│   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+│       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+├── jupyter_builder==1.4.0 [requires: jupyter_core]
+│   ├── jupyterlab==4.7.0 [requires: jupyter_builder>=1.4.0] (*)
+│   └── notebook==7.7.0 [requires: jupyter_builder>=1.4.0,<2]
 ├── jupyter_client==8.6.3 [requires: jupyter_core>=4.12,!=5.0.*]
 │   ├── ipykernel==6.30.1 [requires: jupyter_client>=8.0.0] (*)
 │   ├── jupyter_server==2.21.1 [requires: jupyter_client>=7.4.4]
 │   │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-│   │   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+│   │   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│   │       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 │   └── nbclient==0.10.2 [requires: jupyter_client>=6.1.12]
 │       └── nbconvert==7.18.0 [requires: nbclient>=0.5.0]
 │           └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
 ├── jupyter_server==2.21.1 [requires: jupyter_core>=4.12,!=5.0.*] (*)
-├── jupyterlab==4.6.4 [requires: jupyter_core] (*)
+├── jupyterlab==4.7.0 [requires: jupyter_core] (*)
 ├── nbclient==0.10.2 [requires: jupyter_core>=4.12,!=5.0.*] (*)
 ├── nbconvert==7.18.0 [requires: jupyter_core>=4.7] (*)
 └── nbformat==5.10.4 [requires: jupyter_core>=4.12,!=5.0.*]
@@ -1375,76 +1386,76 @@ jupyter_core==5.8.1
 jupyter-events==0.12.0
 └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
     ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-        ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-        └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+        ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+        └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === jupyter-lsp ===
 jupyter-lsp==2.3.0
-└── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+└── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 
 === jupyter-server ===
 jupyter_server==2.21.1
 ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-    ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-    └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+    ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+    └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === jupyter-server-terminals ===
 jupyter_server_terminals==0.5.3
 └── jupyter_server==2.21.1 [requires: jupyter_server_terminals>=0.4.4]
     ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-        ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-        └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+        ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+        └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === jupyterlab ===
-jupyterlab==4.6.4
-└── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+jupyterlab==4.7.0
+└── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 
 === jupyterlab-pygments ===
 jupyterlab_pygments==0.3.0
 └── nbconvert==7.18.0 [requires: jupyterlab_pygments]
     └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4]
         ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-        │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-        ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-        ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-        │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-        │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-        ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+        │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+        ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+        ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+        │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+        │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+        ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
         └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-            ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-            └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+            ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+            └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === jupyterlab-server ===
-jupyterlab_server==2.28.0
-├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3]
-│   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-└── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
+jupyterlab_server==2.29.0
+├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+└── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
 
 === kedro ===
 kedro==1.3.0
@@ -1534,16 +1545,16 @@ lark==1.3.1
         └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
             └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
                 ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-                │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-                │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-                ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-                ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-                │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-                │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-                ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+                │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+                │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+                ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+                ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+                │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+                │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+                ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
                 └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-                    ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-                    └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+                    ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+                    └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === lazy-loader ===
 lazy_loader==0.4
@@ -1610,18 +1621,18 @@ MarkupSafe==3.0.3
 │   │       └── kedro-viz==12.6.0 [requires: kedro>=1.0.0]
 │   ├── jupyter_server==2.21.1 [requires: Jinja2>=3.0.3]
 │   │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│   │   │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│   │   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│   │   │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│   │   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
-│   ├── jupyterlab==4.6.4 [requires: Jinja2>=3.0.3] (*)
-│   ├── jupyterlab_server==2.28.0 [requires: Jinja2>=3.0.3] (*)
+│   │       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
+│   ├── jupyterlab==4.7.0 [requires: Jinja2>=3.0.3] (*)
+│   ├── jupyterlab_server==2.29.0 [requires: Jinja2>=3.0.3] (*)
 │   ├── nbconvert==7.18.0 [requires: Jinja2>=3.0]
 │   │   └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
 │   └── spacy==3.8.2 [requires: Jinja2]
@@ -1641,8 +1652,8 @@ matplotlib==3.9.4
 === matplotlib-inline ===
 matplotlib-inline==0.1.7
 ├── ipykernel==6.30.1 [requires: matplotlib-inline>=0.1]
-│   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-│       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+│   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+│       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 └── ipython==8.37.0 [requires: matplotlib-inline]
     ├── ipykernel==6.30.1 [requires: ipython>=7.23.1] (*)
     └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
@@ -1681,16 +1692,16 @@ mistune==3.3.4
 └── nbconvert==7.18.0 [requires: mistune>=2.0.3,<4]
     └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4]
         ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-        │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-        ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-        ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-        │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-        │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-        ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+        │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+        ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+        ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+        │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+        │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+        ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
         └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-            ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-            └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+            ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+            └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === mltable ===
 mltable==1.6.3
@@ -1787,46 +1798,46 @@ nbclient==0.10.2
 └── nbconvert==7.18.0 [requires: nbclient>=0.5.0]
     └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4]
         ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-        │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-        ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-        ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-        │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-        │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-        ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+        │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+        ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+        ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+        │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+        │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+        ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
         └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-            ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-            └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+            ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+            └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === nbconvert ===
 nbconvert==7.18.0
 └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4]
     ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-        ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-        └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+        ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+        └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === nbformat ===
 nbformat==5.10.4
 ├── jupyter_server==2.21.1 [requires: nbformat>=5.3.0]
 │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│   │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│   │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 ├── nbclient==0.10.2 [requires: nbformat>=5.1]
 │   └── nbconvert==7.18.0 [requires: nbclient>=0.5.0]
 │       └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
@@ -1835,8 +1846,8 @@ nbformat==5.10.4
 === nest-asyncio ===
 nest-asyncio==1.6.0
 └── ipykernel==6.30.1 [requires: nest-asyncio>=1.4]
-    └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-        └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+    └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+        └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 
 === networkx ===
 networkx==3.5
@@ -1847,13 +1858,13 @@ nltk==3.10.4
 └── evidently==0.7.23 [requires: nltk>=3.6.7]
 
 === notebook ===
-notebook==7.6.3
+notebook==7.7.0
 
 === notebook-shim ===
 notebook_shim==0.2.4
-├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2]
-│   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-└── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2]
+│   └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+└── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === numpy ===
 numpy==2.0.2
@@ -2185,16 +2196,16 @@ orjson==3.11.7
 overrides==7.7.0
 └── jupyter_server==2.21.1 [requires: overrides>=5.0]
     ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-        ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-        └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+        ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+        └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === packaging ===
 packaging==25.0
@@ -2214,23 +2225,23 @@ packaging==25.0
 ├── deprecation==2.1.0 [requires: packaging]
 │   └── evidently==0.7.23 [requires: deprecation>=2.1.0]
 ├── ipykernel==6.30.1 [requires: packaging>=22]
-│   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-│       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+│   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+│       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 ├── jupyter-events==0.12.0 [requires: packaging]
 │   └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
 │       ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│       │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-│       ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│       ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│       │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│       │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│       ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│       │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+│       ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│       ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│       │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│       │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│       ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │       └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│           ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│           └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│           ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│           └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 ├── jupyter_server==2.21.1 [requires: packaging>=22.0] (*)
-├── jupyterlab==4.6.4 [requires: packaging>=23.2] (*)
-├── jupyterlab_server==2.28.0 [requires: packaging>=21.3] (*)
+├── jupyterlab==4.7.0 [requires: packaging>=24.2] (*)
+├── jupyterlab_server==2.29.0 [requires: packaging>=21.3] (*)
 ├── kedro-viz==12.6.0 [requires: packaging>=23.0]
 ├── lazy_loader==0.4 [requires: packaging]
 │   └── kedro-datasets==10.0.0 [requires: lazy_loader] (*)
@@ -2239,27 +2250,27 @@ packaging==25.0
 │       └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── matplotlib==3.9.4 [requires: packaging>=20.0]
 │   └── seaborn==0.13.2 [requires: matplotlib>=3.4,!=3.6.1]
-├── nab==0.0.34 [requires: packaging>=26.4]
+├── nab==0.0.35 [requires: packaging>=26.4]
 │   └── pipdeptree==4.2.23 [requires: nab>=0.0.33]
-├── nab-candidates==0.0.34 [requires: packaging>=26.4]
-│   ├── nab==0.0.34 [requires: nab-candidates==0.0.34] (*)
-│   ├── nab-project==0.0.34 [requires: nab-candidates==0.0.34]
-│   │   ├── nab==0.0.34 [requires: nab-project==0.0.34] (*)
+├── nab-candidates==0.0.35 [requires: packaging>=26.4]
+│   ├── nab==0.0.35 [requires: nab-candidates==0.0.35] (*)
+│   ├── nab-project==0.0.35 [requires: nab-candidates==0.0.35]
+│   │   ├── nab==0.0.35 [requires: nab-project==0.0.35] (*)
 │   │   └── pipdeptree==4.2.23 [requires: nab-project>=0.0.33]
-│   └── nab-provider==0.0.34 [requires: nab-candidates==0.0.34]
-│       ├── nab==0.0.34 [requires: nab-provider==0.0.34] (*)
-│       └── nab-project==0.0.34 [requires: nab-provider==0.0.34] (*)
-├── nab-index==0.0.34 [requires: packaging>=26.4]
-│   ├── nab==0.0.34 [requires: nab-index==0.0.34] (*)
-│   ├── nab-project==0.0.34 [requires: nab-index==0.0.34] (*)
-│   ├── nab-provider==0.0.34 [requires: nab-index==0.0.34] (*)
+│   └── nab-provider==0.0.35 [requires: nab-candidates==0.0.35]
+│       ├── nab==0.0.35 [requires: nab-provider==0.0.35] (*)
+│       └── nab-project==0.0.35 [requires: nab-provider==0.0.35] (*)
+├── nab-index==0.0.35 [requires: packaging>=26.4]
+│   ├── nab==0.0.35 [requires: nab-index==0.0.35] (*)
+│   ├── nab-project==0.0.35 [requires: nab-index==0.0.35] (*)
+│   ├── nab-provider==0.0.35 [requires: nab-index==0.0.35] (*)
 │   └── pipdeptree==4.2.23 [requires: nab-index>=0.0.19]
-├── nab-markersets==0.0.34 [requires: packaging>=26.4]
-│   ├── nab==0.0.34 [requires: nab-markersets==0.0.34] (*)
-│   ├── nab-project==0.0.34 [requires: nab-markersets==0.0.34] (*)
-│   └── nab-provider==0.0.34 [requires: nab-markersets==0.0.34] (*)
-├── nab-project==0.0.34 [requires: packaging>=26.4] (*)
-├── nab-provider==0.0.34 [requires: packaging>=26.4] (*)
+├── nab-markersets==0.0.35 [requires: packaging>=26.4]
+│   ├── nab==0.0.35 [requires: nab-markersets==0.0.35] (*)
+│   ├── nab-project==0.0.35 [requires: nab-markersets==0.0.35] (*)
+│   └── nab-provider==0.0.35 [requires: nab-markersets==0.0.35] (*)
+├── nab-project==0.0.35 [requires: packaging>=26.4] (*)
+├── nab-provider==0.0.35 [requires: packaging>=26.4] (*)
 ├── nbconvert==7.18.0 [requires: packaging]
 │   └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
 ├── opentelemetry-instrumentation==0.66b2 [requires: packaging>=18.0]
@@ -2303,7 +2314,7 @@ packaging==25.0
 ├── spacy==3.8.2 [requires: packaging>=20.0]
 ├── statsmodels==0.14.4 [requires: packaging>=21.3]
 │   └── evidently==0.7.23 [requires: statsmodels>=0.14.0]
-├── strawberry-graphql==0.346.1 [requires: packaging>=23]
+├── strawberry-graphql==0.348.0 [requires: packaging>=23]
 ├── thinc==8.3.8 [requires: packaging>=20.0]
 │   └── spacy==3.8.2 [requires: thinc>=8.3.0,<8.4.0]
 ├── weasel==0.4.1 [requires: packaging>=20.0]
@@ -2324,16 +2335,16 @@ pandocfilters==1.5.1
 └── nbconvert==7.18.0 [requires: pandocfilters>=1.4.1]
     └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4]
         ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-        │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-        ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-        ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-        │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-        │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-        ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+        │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+        ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+        ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+        │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+        │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+        ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
         └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-            ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-            └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+            ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+            └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === parse ===
 parse==1.20.2
@@ -2354,8 +2365,8 @@ parso==0.8.5
 └── jedi==0.19.2 [requires: parso>=0.8.4,<0.9.0]
     └── ipython==8.37.0 [requires: jedi>=0.16]
         ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-        │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+        │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
         └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 
 === pathspec ===
@@ -2371,8 +2382,8 @@ patsy==0.5.6
 pexpect==4.9.0
 └── ipython==8.37.0 [requires: pexpect>4.3]
     ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-    │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+    │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
     └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 
 === pillow ===
@@ -2384,29 +2395,29 @@ pillow==13.0.0
 platformdirs==4.5.0
 ├── jupyter_core==5.8.1 [requires: platformdirs>=2.5]
 │   ├── ipykernel==6.30.1 [requires: jupyter_core>=4.12,!=5.0.*]
-│   │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-│   │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│   ├── jupyter_builder==1.0.2 [requires: jupyter_core]
-│   │   ├── jupyterlab==4.6.4 [requires: jupyter_builder>=1.0.2] (*)
-│   │   └── notebook==7.6.3 [requires: jupyter_builder>=1.0.2,<2]
+│   │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+│   │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│   ├── jupyter_builder==1.4.0 [requires: jupyter_core]
+│   │   ├── jupyterlab==4.7.0 [requires: jupyter_builder>=1.4.0] (*)
+│   │   └── notebook==7.7.0 [requires: jupyter_builder>=1.4.0,<2]
 │   ├── jupyter_client==8.6.3 [requires: jupyter_core>=4.12,!=5.0.*]
 │   │   ├── ipykernel==6.30.1 [requires: jupyter_client>=8.0.0] (*)
 │   │   ├── jupyter_server==2.21.1 [requires: jupyter_client>=7.4.4]
 │   │   │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   │   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-│   │   │   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │   │   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   │   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   │   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │   │   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   │   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+│   │   │   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │   │   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   │   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   │   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │   │   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │   │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │   │       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │   │       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│   │   │       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │   │       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 │   │   └── nbclient==0.10.2 [requires: jupyter_client>=6.1.12]
 │   │       └── nbconvert==7.18.0 [requires: nbclient>=0.5.0]
 │   │           └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
 │   ├── jupyter_server==2.21.1 [requires: jupyter_core>=4.12,!=5.0.*] (*)
-│   ├── jupyterlab==4.6.4 [requires: jupyter_core] (*)
+│   ├── jupyterlab==4.7.0 [requires: jupyter_core] (*)
 │   ├── nbclient==0.10.2 [requires: jupyter_core>=4.12,!=5.0.*] (*)
 │   ├── nbconvert==7.18.0 [requires: jupyter_core>=4.7] (*)
 │   └── nbformat==5.10.4 [requires: jupyter_core>=4.12,!=5.0.*]
@@ -2460,23 +2471,23 @@ preshed==3.0.9
 prometheus_client==0.23.1
 └── jupyter_server==2.21.1 [requires: prometheus_client>=0.9]
     ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-        ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-        └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+        ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+        └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === prompt-toolkit ===
 prompt_toolkit==3.0.52
 └── ipython==8.37.0 [requires: prompt_toolkit>=3.0.41,<3.1.0]
     ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-    │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+    │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
     └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 
 === propcache ===
@@ -2499,29 +2510,29 @@ psutil==7.1.0
 │       └── azure-ai-ml==1.31.0 [requires: azure-monitor-opentelemetry]
 │           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 └── ipykernel==6.30.1 [requires: psutil>=5.7]
-    └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-        └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+    └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+        └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 
 === ptyprocess ===
 ptyprocess==0.7.0
 ├── pexpect==4.9.0 [requires: ptyprocess>=0.5]
 │   └── ipython==8.37.0 [requires: pexpect>4.3]
 │       ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-│       │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-│       │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+│       │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+│       │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 │       └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 └── terminado==0.18.1 [requires: ptyprocess]
     ├── jupyter_server==2.21.1 [requires: terminado>=0.8.3]
     │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-    │   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    │   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    │   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+    │   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    │   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    │   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-    │       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-    │       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+    │       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+    │       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
     └── jupyter_server_terminals==0.5.3 [requires: terminado>=0.8.3]
         └── jupyter_server==2.21.1 [requires: jupyter_server_terminals>=0.4.4] (*)
 
@@ -2530,8 +2541,8 @@ pure_eval==0.2.3
 └── stack-data==0.6.3 [requires: pure_eval]
     └── ipython==8.37.0 [requires: stack-data]
         ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-        │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+        │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
         └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 
 === pyarrow ===
@@ -2549,16 +2560,16 @@ pycparser==2.23
     │   └── argon2-cffi==25.1.0 [requires: argon2-cffi-bindings]
     │       └── jupyter_server==2.21.1 [requires: argon2-cffi>=21.1]
     │           ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │           │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    │           │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    │           ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    │           ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │           │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │           │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    │           ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │           │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    │           │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    │           ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    │           ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │           │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │           │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    │           ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     │           └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-    │               ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-    │               └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+    │               ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+    │               └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
     ├── azure-datalake-store==0.0.53 [requires: cffi]
     │   └── adlfs==2023.10.0 [requires: azure-datalake-store>=0.0.46,<0.1]
     │       └── kedro-azureml==1.0.0 [requires: adlfs>=2022.2.0]
@@ -2632,21 +2643,21 @@ pydash==8.0.5
 Pygments==2.20.0
 ├── ipython==8.37.0 [requires: Pygments>=2.4.0]
 │   ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-│   │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-│   │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+│   │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+│   │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 │   └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 ├── nbconvert==7.18.0 [requires: Pygments>=2.4.1]
 │   └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4]
 │       ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│       │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-│       ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│       ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│       │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│       │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│       ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│       │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+│       ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│       ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│       │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│       │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│       ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │       └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│           ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│           └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│           ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│           └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 ├── pytest==9.0.3 [requires: Pygments>=2.7.2]
 │   ├── pytest-cov==6.3.0 [requires: pytest>=6.2.5]
 │   └── pytest-mock==2.0.0 [requires: pytest>=2.7]
@@ -2715,8 +2726,8 @@ pyproject_hooks==1.2.0
 │   │   │   └── kedro-viz==12.6.0 [requires: kedro-telemetry>=0.6.0]
 │   │   └── kedro-viz==12.6.0 [requires: kedro>=1.0.0]
 │   └── pip-tools==7.7.0 [requires: build>=1.0.0]
-├── nab-project==0.0.34 [requires: pyproject_hooks>=1.2]
-│   ├── nab==0.0.34 [requires: nab-project==0.0.34]
+├── nab-project==0.0.35 [requires: pyproject_hooks>=1.2]
+│   ├── nab==0.0.35 [requires: nab-project==0.0.35]
 │   │   └── pipdeptree==4.2.23 [requires: nab>=0.0.33]
 │   └── pipdeptree==4.2.23 [requires: nab-project>=0.0.33]
 └── pip-tools==7.7.0 [requires: pyproject_hooks]
@@ -2755,19 +2766,19 @@ python-dateutil==2.9.0.post0
 │           └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
 │               └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
 │                   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│                   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│                   │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│                   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│                   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│                   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│                   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│                   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│                   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│                   │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│                   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│                   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│                   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│                   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│                   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │                   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│                       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│                       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│                       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│                       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 ├── jupyter_client==8.6.3 [requires: python-dateutil>=2.8.2]
 │   ├── ipykernel==6.30.1 [requires: jupyter_client>=8.0.0]
-│   │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0] (*)
+│   │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0] (*)
 │   ├── jupyter_server==2.21.1 [requires: jupyter_client>=7.4.4] (*)
 │   └── nbclient==0.10.2 [requires: jupyter_client>=6.1.12]
 │       └── nbconvert==7.18.0 [requires: nbclient>=0.5.0]
@@ -2781,7 +2792,7 @@ python-dateutil==2.9.0.post0
 │   ├── seaborn==0.13.2 [requires: pandas>=1.2]
 │   └── statsmodels==0.14.4 [requires: pandas>=1.4,!=2.1.0]
 │       └── evidently==0.7.23 [requires: statsmodels>=0.14.0]
-├── strawberry-graphql==0.346.1 [requires: python-dateutil>=2.7]
+├── strawberry-graphql==0.348.0 [requires: python-dateutil>=2.7]
 └── strictyaml==1.7.3 [requires: python-dateutil>=2.6.0]
     └── azure-ai-ml==1.31.0 [requires: strictyaml<2.0.0]
         └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
@@ -2798,16 +2809,16 @@ python-json-logger==3.3.0
 └── jupyter-events==0.12.0 [requires: python-json-logger>=2.0.4]
     └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
         ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-        │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-        ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-        ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-        │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-        │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-        ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+        │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+        ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+        ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+        │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+        │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+        ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
         └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-            ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-            └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+            ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+            └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === python-multipart ===
 python-multipart==0.0.37
@@ -2842,7 +2853,7 @@ pytz==2025.2
         └── evidently==0.7.23 [requires: statsmodels>=0.14.0]
 
 === pyyaml ===
-PyYAML==6.0.3
+PyYAML==6.0.5
 ├── azure-ai-ml==1.31.0 [requires: PyYAML>=5.1.0,<7.0.0]
 │   └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
 ├── azureml-dataprep==5.1.6 [requires: PyYAML>=5.1.0,<7.0.0]
@@ -2863,16 +2874,16 @@ PyYAML==6.0.3
 ├── jupyter-events==0.12.0 [requires: PyYAML>=5.3]
 │   └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
 │       ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│       │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│       │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│       ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│       ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│       │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│       │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│       ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│       │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│       │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│       ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│       ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│       │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│       │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│       ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │       └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│           ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│           └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│           ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│           └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 ├── kedro==1.3.0 [requires: PyYAML>=4.2,<7.0] (*)
 ├── kedro_fast_api==0.6.1 [requires: PyYAML]
 ├── litestar==2.24.0 [requires: PyYAML]
@@ -2888,21 +2899,21 @@ PyYAML==6.0.3
 === pyzmq ===
 pyzmq==27.1.0
 ├── ipykernel==6.30.1 [requires: pyzmq>=25]
-│   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-│       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+│   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+│       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 ├── jupyter_client==8.6.3 [requires: pyzmq>=23.0]
 │   ├── ipykernel==6.30.1 [requires: jupyter_client>=8.0.0] (*)
 │   ├── jupyter_server==2.21.1 [requires: jupyter_client>=7.4.4]
 │   │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-│   │   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+│   │   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│   │       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 │   └── nbclient==0.10.2 [requires: jupyter_client>=6.1.12]
 │       └── nbconvert==7.18.0 [requires: nbclient>=0.5.0]
 │           └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
@@ -2918,17 +2929,17 @@ referencing==0.36.2
 │   ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
 │   │   └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
 │   │       ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │       │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│   │       │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│   │       ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │       ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │       │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │       │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │       ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │       │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│   │       │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│   │       ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │       ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │       │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │       │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │       ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │       └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │           ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │           └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
-│   ├── jupyterlab_server==2.28.0 [requires: jsonschema>=4.18.0] (*)
+│   │           ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │           └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
+│   ├── jupyterlab_server==2.29.0 [requires: jsonschema>=4.18.0] (*)
 │   ├── mltable==1.6.3 [requires: jsonschema>=4.0.0,<5.0.0]
 │   └── nbformat==5.10.4 [requires: jsonschema>=2.6]
 │       ├── jupyter_server==2.21.1 [requires: nbformat>=5.3.0] (*)
@@ -2995,10 +3006,10 @@ requests==2.33.0
 ├── evidently==0.7.23 [requires: requests>=2.32.0]
 ├── iterative-telemetry==0.0.8 [requires: requests]
 │   └── evidently==0.7.23 [requires: iterative-telemetry>=0.0.5]
-├── jupyterlab_server==2.28.0 [requires: requests>=2.31]
-│   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3]
-│   │   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
+├── jupyterlab_server==2.29.0 [requires: requests>=2.31]
+│   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │   └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
 ├── kedro-telemetry==0.7.0 [requires: requests~=2.20] (*)
 ├── msal==1.37.0 [requires: requests>=2.0.0,<3]
 │   ├── azure-datalake-store==0.0.53 [requires: msal>=1.16.0,<2] (*)
@@ -3027,16 +3038,16 @@ rfc3339-validator==0.1.4
 │   └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
 │       └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
 │           ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│           │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│           │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│           ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│           ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│           │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│           │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│           ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│           │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│           │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│           ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│           ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│           │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│           │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│           ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │           └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│               ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│               └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│               ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│               └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 └── jupyter-events==0.12.0 [requires: rfc3339-validator] (*)
 
 === rfc3986-validator ===
@@ -3045,16 +3056,16 @@ rfc3986-validator==0.1.1
 │   └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
 │       └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
 │           ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│           │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│           │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│           ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│           ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│           │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│           │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│           ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│           │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│           │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│           ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│           ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│           │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│           │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│           ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │           └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│               ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│               └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│               ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│               └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 └── jupyter-events==0.12.0 [requires: rfc3986-validator>=0.1.1] (*)
 
 === rfc3987-syntax ===
@@ -3063,16 +3074,16 @@ rfc3987-syntax==1.1.0
     └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
         └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
             ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-            │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-            │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-            ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-            ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-            │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-            │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-            ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+            │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+            │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+            ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+            ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+            │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+            │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+            ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
             └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-                ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-                └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+                ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+                └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === rich ===
 rich==14.1.0
@@ -3119,17 +3130,17 @@ rpds-py==0.27.1
 │   ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
 │   │   └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
 │   │       ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │       │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│   │       │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│   │       ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │       ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │       │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │       │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │       ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │       │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│   │       │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│   │       ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │       ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │       │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │       │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │       ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │       └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │           ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │           └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
-│   ├── jupyterlab_server==2.28.0 [requires: jsonschema>=4.18.0] (*)
+│   │           ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │           └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
+│   ├── jupyterlab_server==2.29.0 [requires: jsonschema>=4.18.0] (*)
 │   ├── mltable==1.6.3 [requires: jsonschema>=4.0.0,<5.0.0]
 │   └── nbformat==5.10.4 [requires: jsonschema>=2.6]
 │       ├── jupyter_server==2.21.1 [requires: nbformat>=5.3.0] (*)
@@ -3181,16 +3192,16 @@ semver==3.2.0
 Send2Trash==1.8.3
 └── jupyter_server==2.21.1 [requires: Send2Trash>=1.8.2]
     ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-        ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-        └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+        ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+        └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === shellingham ===
 shellingham==1.5.4
@@ -3225,19 +3236,19 @@ six==1.17.0
 │   │           └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
 │   │               └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
 │   │                   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │                   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│   │                   │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│   │                   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │                   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │                   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │                   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │                   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │                   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│   │                   │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│   │                   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │                   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │                   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │                   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │                   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │                   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │                       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │                       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│   │                       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │                       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 │   ├── jupyter_client==8.6.3 [requires: python-dateutil>=2.8.2]
 │   │   ├── ipykernel==6.30.1 [requires: jupyter_client>=8.0.0]
-│   │   │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0] (*)
+│   │   │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0] (*)
 │   │   ├── jupyter_server==2.21.1 [requires: jupyter_client>=7.4.4] (*)
 │   │   └── nbclient==0.10.2 [requires: jupyter_client>=6.1.12]
 │   │       └── nbconvert==7.18.0 [requires: nbclient>=0.5.0]
@@ -3250,7 +3261,7 @@ six==1.17.0
 │   │   ├── kedro-viz==12.6.0 [requires: pandas>=2.0,<4.0]
 │   │   ├── seaborn==0.13.2 [requires: pandas>=1.2]
 │   │   └── statsmodels==0.14.4 [requires: pandas>=1.4,!=2.1.0] (*)
-│   ├── strawberry-graphql==0.346.1 [requires: python-dateutil>=2.7]
+│   ├── strawberry-graphql==0.348.0 [requires: python-dateutil>=2.7]
 │   └── strictyaml==1.7.3 [requires: python-dateutil>=2.6.0]
 │       └── azure-ai-ml==1.31.0 [requires: strictyaml<2.0.0]
 │           └── kedro-azureml==1.0.0 [requires: azure-ai-ml>=1.2.0]
@@ -3290,16 +3301,16 @@ soupsieve==4.0.1
     └── nbconvert==7.18.0 [requires: beautifulsoup4]
         └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4]
             ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-            │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-            │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-            ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-            ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-            │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-            │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-            ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+            │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+            │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+            ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+            ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+            │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+            │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+            ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
             └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-                ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-                └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+                ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+                └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === spacy ===
 spacy==3.8.2
@@ -3330,12 +3341,12 @@ srsly==2.4.8
 stack-data==0.6.3
 └── ipython==8.37.0 [requires: stack-data]
     ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-    │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+    │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
     └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 
 === starlette ===
-starlette==1.3.1
+starlette==1.11.2
 └── fastapi==0.136.3 [requires: starlette>=0.46.0]
     ├── kedro_fast_api==0.6.1 [requires: fastapi]
     └── kedro-viz==12.6.0 [requires: fastapi>=0.100.0,<0.200.0]
@@ -3345,7 +3356,7 @@ statsmodels==0.14.4
 └── evidently==0.7.23 [requires: statsmodels>=0.14.0]
 
 === strawberry-graphql ===
-strawberry-graphql==0.346.1
+strawberry-graphql==0.348.0
 
 === strictyaml ===
 strictyaml==1.7.3
@@ -3362,16 +3373,16 @@ tenacity==9.1.2
 terminado==0.18.1
 ├── jupyter_server==2.21.1 [requires: terminado>=0.8.3]
 │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-│   │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-│   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+│   │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+│   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 └── jupyter_server_terminals==0.5.3 [requires: terminado>=0.8.3]
     └── jupyter_server==2.21.1 [requires: jupyter_server_terminals>=0.4.4] (*)
 
@@ -3405,10 +3416,10 @@ tinycss2==1.4.0
 
 === tomli ===
 tomli==2.2.1
-├── nab==0.0.34 [requires: tomli>=2.2]
+├── nab==0.0.35 [requires: tomli>=2.2]
 │   └── pipdeptree==4.2.23 [requires: nab>=0.0.33]
-└── nab-project==0.0.34 [requires: tomli>=2.2]
-    ├── nab==0.0.34 [requires: nab-project==0.0.34] (*)
+└── nab-project==0.0.35 [requires: tomli>=2.2]
+    ├── nab==0.0.35 [requires: nab-project==0.0.35] (*)
     └── pipdeptree==4.2.23 [requires: nab-project>=0.0.33]
 
 === tomli-w ===
@@ -3427,29 +3438,29 @@ tomli_w==1.2.0
 └── kedro-telemetry==0.7.0 [requires: tomli_w] (*)
 
 === tornado ===
-tornado==6.6.1
+tornado==6.6.2
 ├── ipykernel==6.30.1 [requires: tornado>=6.2]
-│   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-│       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+│   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+│       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 ├── jupyter_client==8.6.3 [requires: tornado>=6.2]
 │   ├── ipykernel==6.30.1 [requires: jupyter_client>=8.0.0] (*)
 │   ├── jupyter_server==2.21.1 [requires: jupyter_client>=7.4.4]
 │   │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-│   │   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+│   │   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│   │       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 │   └── nbclient==0.10.2 [requires: jupyter_client>=6.1.12]
 │       └── nbconvert==7.18.0 [requires: nbclient>=0.5.0]
 │           └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
 ├── jupyter_server==2.21.1 [requires: tornado>=6.2.0] (*)
-├── jupyterlab==4.6.4 [requires: tornado>=6.2.0] (*)
-├── notebook==7.6.3 [requires: tornado>=6.2.0]
+├── jupyterlab==4.7.0 [requires: tornado>=6.2.0] (*)
+├── notebook==7.7.0 [requires: tornado>=6.2.0]
 └── terminado==0.18.1 [requires: tornado>=6.1.0]
     ├── jupyter_server==2.21.1 [requires: terminado>=0.8.3] (*)
     └── jupyter_server_terminals==0.5.3 [requires: terminado>=0.8.3]
@@ -3466,36 +3477,36 @@ tqdm==4.67.1
 === traitlets ===
 traitlets==5.14.3
 ├── ipykernel==6.30.1 [requires: traitlets>=5.4.0]
-│   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-│       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+│   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+│       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 ├── ipython==8.37.0 [requires: traitlets>=5.13.0]
 │   ├── ipykernel==6.30.1 [requires: ipython>=7.23.1] (*)
 │   └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
-├── jupyter_builder==1.0.2 [requires: traitlets]
-│   ├── jupyterlab==4.6.4 [requires: jupyter_builder>=1.0.2] (*)
-│   └── notebook==7.6.3 [requires: jupyter_builder>=1.0.2,<2]
+├── jupyter_builder==1.4.0 [requires: traitlets]
+│   ├── jupyterlab==4.7.0 [requires: jupyter_builder>=1.4.0] (*)
+│   └── notebook==7.7.0 [requires: jupyter_builder>=1.4.0,<2]
 ├── jupyter_client==8.6.3 [requires: traitlets>=5.3]
 │   ├── ipykernel==6.30.1 [requires: jupyter_client>=8.0.0] (*)
 │   ├── jupyter_server==2.21.1 [requires: jupyter_client>=7.4.4]
 │   │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-│   │   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+│   │   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│   │       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 │   └── nbclient==0.10.2 [requires: jupyter_client>=6.1.12]
 │       └── nbconvert==7.18.0 [requires: nbclient>=0.5.0]
 │           └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
 ├── jupyter_core==5.8.1 [requires: traitlets>=5.3]
 │   ├── ipykernel==6.30.1 [requires: jupyter_core>=4.12,!=5.0.*] (*)
-│   ├── jupyter_builder==1.0.2 [requires: jupyter_core] (*)
+│   ├── jupyter_builder==1.4.0 [requires: jupyter_core] (*)
 │   ├── jupyter_client==8.6.3 [requires: jupyter_core>=4.12,!=5.0.*] (*)
 │   ├── jupyter_server==2.21.1 [requires: jupyter_core>=4.12,!=5.0.*] (*)
-│   ├── jupyterlab==4.6.4 [requires: jupyter_core] (*)
+│   ├── jupyterlab==4.7.0 [requires: jupyter_core] (*)
 │   ├── nbclient==0.10.2 [requires: jupyter_core>=4.12,!=5.0.*] (*)
 │   ├── nbconvert==7.18.0 [requires: jupyter_core>=4.7] (*)
 │   └── nbformat==5.10.4 [requires: jupyter_core>=4.12,!=5.0.*]
@@ -3505,7 +3516,7 @@ traitlets==5.14.3
 ├── jupyter-events==0.12.0 [requires: traitlets>=5.3]
 │   └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0] (*)
 ├── jupyter_server==2.21.1 [requires: traitlets>=5.6.0] (*)
-├── jupyterlab==4.6.4 [requires: traitlets] (*)
+├── jupyterlab==4.7.0 [requires: traitlets] (*)
 ├── matplotlib-inline==0.1.7 [requires: traitlets]
 │   ├── ipykernel==6.30.1 [requires: matplotlib-inline>=0.1] (*)
 │   └── ipython==8.37.0 [requires: matplotlib-inline] (*)
@@ -3513,21 +3524,35 @@ traitlets==5.14.3
 ├── nbconvert==7.18.0 [requires: traitlets>=5.1] (*)
 └── nbformat==5.10.4 [requires: traitlets>=5.1] (*)
 
+=== truststore ===
+truststore==0.10.5
+├── httpcore2==2.3.0 [requires: truststore>=0.10]
+│   └── httpx2==2.3.0 [requires: httpcore2==2.3.0]
+│       └── jupyterlab==4.7.0 [requires: httpx2>=2,<3]
+│           └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+├── httpx2==2.3.0 [requires: truststore>=0.10] (*)
+└── nab-index==0.0.35 [requires: truststore>=0.10, extra: urllib3]
+    ├── nab==0.0.35 [requires: nab-index==0.0.35]
+    │   └── pipdeptree==4.2.23 [requires: nab>=0.0.33]
+    └── nab-project==0.0.35 [requires: nab-index==0.0.35]
+        ├── nab==0.0.35 [requires: nab-project==0.0.35] (*)
+        └── pipdeptree==4.2.23 [requires: nab-project>=0.0.33]
+
 === turbohtml ===
 turbohtml==1.17.2
 └── nbconvert==7.18.0 [requires: turbohtml>=1.16.1]
     └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4]
         ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-        │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-        ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-        ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-        │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-        │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-        ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+        │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+        ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+        ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+        │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+        │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+        ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
         └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-            ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-            └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+            ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+            └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === typer ===
 typer==0.12.5
@@ -3557,16 +3582,16 @@ types-python-dateutil==2.9.0.20250822
             └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
                 └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
                     ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-                    │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-                    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-                    ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-                    ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-                    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-                    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-                    ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+                    │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+                    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+                    ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+                    ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+                    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+                    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+                    ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
                     └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-                        ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-                        └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+                        ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+                        └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === typing-extensions ===
 typing_extensions==4.16.0
@@ -3577,23 +3602,24 @@ typing_extensions==4.16.0
 │   └── aiohttp==3.14.5 [requires: aiosignal>=1.4.0] (*)
 ├── anyio==4.15.1 [requires: typing_extensions>=4.16.0]
 │   ├── httpx==0.28.1 [requires: anyio]
-│   │   ├── jupyterlab==4.6.4 [requires: httpx>=0.25.0,<1]
-│   │   │   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
 │   │   └── litestar==2.24.0 [requires: httpx>=0.22]
 │   │       └── evidently==0.7.23 [requires: litestar>=2.19.0]
+│   ├── httpx2==2.3.0 [requires: anyio]
+│   │   └── jupyterlab==4.7.0 [requires: httpx2>=2,<3]
+│   │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
 │   ├── jupyter_server==2.21.1 [requires: anyio>=3.1.0]
 │   │   ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-│   │   │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0] (*)
-│   │   ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-│   │   ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-│   │   │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-│   │   │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-│   │   ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+│   │   │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0] (*)
+│   │   ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+│   │   ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+│   │   │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+│   │   │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+│   │   ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
 │   │   └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-│   │       ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-│   │       └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+│   │       ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+│   │       └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 │   ├── litestar==2.24.0 [requires: anyio>=3] (*)
-│   ├── starlette==1.3.1 [requires: anyio>=3.6.2,<5]
+│   ├── starlette==1.11.2 [requires: anyio>=4.0.0,<5]
 │   │   └── fastapi==0.136.3 [requires: starlette>=0.46.0]
 │   │       ├── kedro_fast_api==0.6.1 [requires: fastapi]
 │   │       └── kedro-viz==12.6.0 [requires: fastapi>=0.100.0,<0.200.0]
@@ -3642,14 +3668,14 @@ typing_extensions==4.16.0
 │   └── nbconvert==7.18.0 [requires: beautifulsoup4]
 │       └── jupyter_server==2.21.1 [requires: nbconvert>=6.4.4] (*)
 ├── cross-web==0.7.0 [requires: typing_extensions>=4.14.0]
-│   └── strawberry-graphql==0.346.1 [requires: cross-web>=0.6.0]
+│   └── strawberry-graphql==0.348.0 [requires: cross-web>=0.6.0]
 ├── exceptiongroup==1.3.0 [requires: typing_extensions>=4.6.0]
 ├── fastapi==0.136.3 [requires: typing_extensions>=4.8.0] (*)
 ├── ipython==8.37.0 [requires: typing_extensions>=4.6]
 │   ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-│   │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0] (*)
+│   │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0] (*)
 │   └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
-├── jupyterlab==4.6.4 [requires: typing_extensions>=4.4.0] (*)
+├── jupyterlab==4.7.0 [requires: typing_extensions>=4.6.1] (*)
 ├── kedro==1.3.0 [requires: typing_extensions>=4.0]
 │   ├── kedro-azureml==1.0.0 [requires: kedro>=1.0.0,<2.0.0]
 │   ├── kedro-boot==0.3.0 [requires: kedro>=1.0.0,<2.0]
@@ -3750,7 +3776,7 @@ typing_extensions==4.16.0
 │   │   ├── azureml-dataprep==5.1.6 [requires: jsonschema] (*)
 │   │   ├── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
 │   │   │   └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0] (*)
-│   │   ├── jupyterlab_server==2.28.0 [requires: jsonschema>=4.18.0] (*)
+│   │   ├── jupyterlab_server==2.29.0 [requires: jsonschema>=4.18.0] (*)
 │   │   ├── mltable==1.6.3 [requires: jsonschema>=4.0.0,<5.0.0]
 │   │   └── nbformat==5.10.4 [requires: jsonschema>=2.6]
 │   │       ├── jupyter_server==2.21.1 [requires: nbformat>=5.3.0] (*)
@@ -3761,8 +3787,8 @@ typing_extensions==4.16.0
 │   │   └── jsonschema==4.25.1 [requires: jsonschema-specifications>=2023.3.6] (*)
 │   └── jupyter-events==0.12.0 [requires: referencing] (*)
 ├── SQLAlchemy==2.0.44 [requires: typing_extensions>=4.6.0]
-├── starlette==1.3.1 [requires: typing_extensions>=4.10.0] (*)
-├── strawberry-graphql==0.346.1 [requires: typing_extensions>=4.14.0]
+├── starlette==1.11.2 [requires: typing_extensions>=4.10.0] (*)
+├── strawberry-graphql==0.348.0 [requires: typing_extensions>=4.14.0]
 ├── typer==0.12.5 [requires: typing_extensions>=3.7.4.3]
 │   ├── evidently==0.7.23 [requires: typer>=0.3]
 │   ├── fastapi-cli==0.0.5 [requires: typer>=0.12.3]
@@ -3806,25 +3832,25 @@ uri-template==1.3.0
     └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
         └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
             ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-            │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-            │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-            ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-            ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-            │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-            │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-            ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+            │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+            │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+            ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+            ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+            │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+            │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+            ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
             └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-                ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-                └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+                ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+                └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === urllib3 ===
 urllib3==2.8.0
 ├── evidently==0.7.23 [requires: urllib3>=1.26.19]
-├── nab-index==0.0.34 [requires: urllib3>=2.0, extra: urllib3]
-│   ├── nab==0.0.34 [requires: nab-index==0.0.34]
+├── nab-index==0.0.35 [requires: urllib3>=2.0, extra: urllib3]
+│   ├── nab==0.0.35 [requires: nab-index==0.0.35]
 │   │   └── pipdeptree==4.2.23 [requires: nab>=0.0.33]
-│   └── nab-project==0.0.34 [requires: nab-index==0.0.34]
-│       ├── nab==0.0.34 [requires: nab-project==0.0.34] (*)
+│   └── nab-project==0.0.35 [requires: nab-index==0.0.35]
+│       ├── nab==0.0.35 [requires: nab-project==0.0.35] (*)
 │       └── pipdeptree==4.2.23 [requires: nab-project>=0.0.33]
 └── requests==2.33.0 [requires: urllib3>=1.26,<3]
     ├── azure-core==1.38.0 [requires: requests>=2.21.0]
@@ -3875,10 +3901,10 @@ urllib3==2.8.0
     ├── evidently==0.7.23 [requires: requests>=2.32.0]
     ├── iterative-telemetry==0.0.8 [requires: requests]
     │   └── evidently==0.7.23 [requires: iterative-telemetry>=0.0.5]
-    ├── jupyterlab_server==2.28.0 [requires: requests>=2.31]
-    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3]
-    │   │   └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
+    ├── jupyterlab_server==2.29.0 [requires: requests>=2.31]
+    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    │   │   └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
     ├── kedro-telemetry==0.7.0 [requires: requests~=2.20] (*)
     ├── msal==1.37.0 [requires: requests>=2.0.0,<3]
     │   ├── azure-datalake-store==0.0.53 [requires: msal>=1.16.0,<2] (*)
@@ -3935,8 +3961,8 @@ wcwidth==0.2.14
 └── prompt_toolkit==3.0.52 [requires: wcwidth]
     └── ipython==8.37.0 [requires: prompt_toolkit>=3.0.41,<3.1.0]
         ├── ipykernel==6.30.1 [requires: ipython>=7.23.1]
-        │   └── jupyterlab==4.6.4 [requires: ipykernel>=6.5.0,!=6.30.0]
-        │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
+        │   └── jupyterlab==4.7.0 [requires: ipykernel>=6.5.0,!=6.30.0]
+        │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
         └── kedro-viz==12.6.0 [requires: ipython>=8.10,<9.0]
 
 === weasel ===
@@ -3949,16 +3975,16 @@ webcolors==24.11.1
     └── jupyter-events==0.12.0 [requires: jsonschema>=4.18.0]
         └── jupyter_server==2.21.1 [requires: jupyter-events>=0.11.0]
             ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-            │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-            │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-            ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-            ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-            │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-            │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-            ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+            │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+            │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+            ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+            ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+            │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+            │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+            ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
             └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-                ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-                └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+                ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+                └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === webencodings ===
 webencodings==0.5.1
@@ -3968,16 +3994,16 @@ webencodings==0.5.1
 websocket-client==1.8.0
 └── jupyter_server==2.21.1 [requires: websocket-client>=1.7]
     ├── jupyter-lsp==2.3.0 [requires: jupyter_server>=1.1.2]
-    │   └── jupyterlab==4.6.4 [requires: jupyter-lsp>=2.0.0]
-    │       └── notebook==7.6.3 [requires: jupyterlab>=4.6.4,<4.7]
-    ├── jupyterlab==4.6.4 [requires: jupyter_server>=2.19.0,<3] (*)
-    ├── jupyterlab_server==2.28.0 [requires: jupyter_server>=1.21,<3]
-    │   ├── jupyterlab==4.6.4 [requires: jupyterlab_server>=2.28.0,<3] (*)
-    │   └── notebook==7.6.3 [requires: jupyterlab_server>=2.28.0,<3]
-    ├── notebook==7.6.3 [requires: jupyter_server>=2.19.0,<3]
+    │   └── jupyterlab==4.7.0 [requires: jupyter-lsp>=2.0.0]
+    │       └── notebook==7.7.0 [requires: jupyterlab>=4.7.0,<4.8]
+    ├── jupyterlab==4.7.0 [requires: jupyter_server>=2.19.0,<3] (*)
+    ├── jupyterlab_server==2.29.0 [requires: jupyter_server>=1.21,<3]
+    │   ├── jupyterlab==4.7.0 [requires: jupyterlab_server>=2.29.0,<3] (*)
+    │   └── notebook==7.7.0 [requires: jupyterlab_server>=2.29.0,<3]
+    ├── notebook==7.7.0 [requires: jupyter_server>=2.19.0,<3]
     └── notebook_shim==0.2.4 [requires: jupyter_server>=1.8,<3]
-        ├── jupyterlab==4.6.4 [requires: notebook_shim>=0.2] (*)
-        └── notebook==7.6.3 [requires: notebook_shim>=0.2,<0.3]
+        ├── jupyterlab==4.7.0 [requires: notebook_shim>=0.2] (*)
+        └── notebook==7.7.0 [requires: notebook_shim>=0.2,<0.3]
 
 === websockets ===
 websockets==14.2

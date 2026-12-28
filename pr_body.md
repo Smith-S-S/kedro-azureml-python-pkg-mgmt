@@ -1,4 +1,4 @@
-Automated update to requirements files following changes to `requirements.in` in commit e87a7523daca427b748b29c1371966530c41b751.
+Automated update to requirements files following changes to `requirements.in` in commit 95773d9f1ea45464f236783fd2571187166e4a95.
 
 **Files updated:**
 - `detailed_requirements.txt` — full pinned dependency graph (pip-compile output)
@@ -32,11 +32,14 @@ Packages that pip-compile resolved but that are not listed anywhere in `requirem
 <summary>Details</summary>
 
 ```
-7 package(s) resolved by pip-compile are not listed in requirements.in:
+10 package(s) resolved by pip-compile are not listed in requirements.in:
   - deprecation
+  - httpcore2
+  - httpx2
   - jupyter-builder
   - opentelemetry-proto
   - protobuf
+  - truststore
   - ujson
   - uuid6
   - werkzeug
