@@ -8,6 +8,9 @@ scikit-learn==1.7.1
 joblib==1.5.2 
 
 turbohtml==1.17.2
+httpcore2==2.18.2
+httpx2==2.18.2
+truststore==0.10.5
 
 ## Visualization
 matplotlib==3.9.4
