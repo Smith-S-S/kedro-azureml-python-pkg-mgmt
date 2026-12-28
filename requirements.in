@@ -129,7 +129,7 @@ jupyter-server==2.21.1
     # The backend web server for Jupyter applications
 jupyter-server-terminals==0.5.3
     # Terminal support for Jupyter Server
-jupyterlab==4.6.4
+jupyterlab==4.7.0
     # The next-generation user interface for Project Jupyter
 jupyterlab-pygments==0.3.0
     # Pygments theme for JupyterLab syntax highlighting
@@ -245,11 +245,11 @@ pysocks==1.7.1
     # SOCKS proxy client
 requests==2.33.0
     # Simple, elegant HTTP library
-starlette==1.3.1
+starlette==1.11.2
     # Lightweight ASGI framework / toolkit
 strawberry-graphql==0.348.0
     # GraphQL library based on Python dataclasses
-tornado==6.6.1
+tornado==6.6.2
     # Asynchronous networking library and web server
 uri-template==1.3.0
     # Implementation of RFC 6570 URI Templates
@@ -334,7 +334,7 @@ python-slugify==8.0.4
     # Returns unicode slugs
 pytoolconfig==1.3.1
     # Manage configuration for Python tools
-pyyaml==6.0.3
+pyyaml==6.0.5
     # YAML parser and emitter
 referencing==0.36.2
     # Implementation of JSON Schema referencing
