@@ -42,7 +42,7 @@ evidently==0.7.23
 spacy==3.8.2
 
 ## Jupyter ecosystem, kernels, and notebook file manipulation
-notebook==7.6.3
+notebook==7.7.0
 
 ## Development Tools, Testing, and Linting
 portalocker==2.10.1
